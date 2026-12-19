@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:53:16.548842Z",
+ "generated": "2026-12-19T16:44:13.542420Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "7aa8f2228cb7987a",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-19T15:26:32Z",
+   "first_seen": "2026-12-19T16:44:13.542420Z",
+   "cves": []
+  },
+  {
+   "id": "8fe4104e19fdd69f",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-19T15:17:34Z",
+   "first_seen": "2026-12-19T16:44:13.542420Z",
+   "cves": []
+  },
   {
    "id": "a325a7c33da245ba",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -1705,22 +1727,22 @@
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.99832,
-   "percentile": 0.99961
+   "epss": 0.99784,
+   "percentile": 0.99956
   },
   "CVE-2022-26771": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.87204
+   "percentile": 0.87216
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83822
+   "percentile": 0.83836
   },
   "CVE-2026-105519": {
    "kev": true,
@@ -1730,19 +1752,19 @@
    "percentile": 0.99935
   },
   "CVE-2026-114938": {
-   "epss": 0.71965,
-   "percentile": 0.99449
+   "epss": 0.72739,
+   "percentile": 0.99468
   },
   "CVE-2026-120017": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.0108,
-   "percentile": 0.66842
+   "epss": 0.01303,
+   "percentile": 0.72049
   },
   "CVE-2026-123793": {
-   "epss": 0.00545,
-   "percentile": 0.47318
+   "epss": 0.00913,
+   "percentile": 0.61877
   },
   "CVE-2026-123903": {
    "kev": true,
@@ -1752,149 +1774,157 @@
    "percentile": 0.99728
   },
   "CVE-2026-125131": {
-   "epss": 0.00512,
-   "percentile": 0.45213
+   "epss": 0.00443,
+   "percentile": 0.4009
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
-   "percentile": 0.85559
+   "percentile": 0.85572
   },
   "CVE-2026-131524": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.09849,
-   "percentile": 0.95778
+   "percentile": 0.95783
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
-   "epss": 0.0085,
-   "percentile": 0.60004
+   "epss": 0.02388,
+   "percentile": 0.84836
   },
   "CVE-2026-134590": {
-   "epss": 0.00234,
-   "percentile": 0.14903
+   "epss": 0.00432,
+   "percentile": 0.3911
   },
   "CVE-2026-134906": {
-   "epss": 0.00409,
-   "percentile": 0.37079
+   "epss": 0.00762,
+   "percentile": 0.57135
   },
   "CVE-2026-134911": {
-   "epss": 0.00556,
-   "percentile": 0.47958
+   "epss": 0.00879,
+   "percentile": 0.6086
   },
   "CVE-2026-138442": {
-   "epss": 0.00624,
-   "percentile": 0.51591
+   "epss": 0.01582,
+   "percentile": 0.76885
   },
   "CVE-2026-140328": {
-   "epss": 0.00546,
-   "percentile": 0.47382
+   "epss": 0.00785,
+   "percentile": 0.57874
   },
   "CVE-2026-141110": {
    "epss": 0.00979,
-   "percentile": 0.63971
+   "percentile": 0.63964
   },
   "CVE-2026-142119": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
-   "epss": 0.28413,
-   "percentile": 0.98211
+   "epss": 0.32436,
+   "percentile": 0.98409
   },
   "CVE-2026-142383": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.58129,
-   "percentile": 0.9913
+   "epss": 0.75921,
+   "percentile": 0.99542
   },
   "CVE-2026-142748": {
    "kev": true,
    "kev_added": "2026-12-09",
    "ransomware": true,
-   "epss": 0.99808,
-   "percentile": 0.99958
+   "epss": 0.9984,
+   "percentile": 0.99961
   },
   "CVE-2026-144285": {
-   "epss": 0.01046,
-   "percentile": 0.65876
+   "epss": 0.01368,
+   "percentile": 0.73384
   },
   "CVE-2026-145705": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.79043,
-   "percentile": 0.99611
+   "epss": 0.80786,
+   "percentile": 0.9964
   },
   "CVE-2026-145930": {
-   "epss": 0.00592,
-   "percentile": 0.49924
+   "epss": 0.00608,
+   "percentile": 0.50691
   },
   "CVE-2026-146700": {
    "epss": 0.00671,
-   "percentile": 0.53773
+   "percentile": 0.53706
   },
   "CVE-2026-146833": {
-   "epss": 0.00376,
-   "percentile": 0.33428
+   "epss": 0.00606,
+   "percentile": 0.50592
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
-   "ransomware": false
+   "ransomware": false,
+   "epss": 0.01649,
+   "percentile": 0.77819
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
-   "ransomware": false
+   "ransomware": false,
+   "epss": 0.03403,
+   "percentile": 0.89478
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
-   "ransomware": false
+   "ransomware": false,
+   "epss": 0.02095,
+   "percentile": 0.8267
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
-   "ransomware": false
+   "ransomware": false,
+   "epss": 0.03068,
+   "percentile": 0.88329
   },
   "CVE-2026-147536": {
-   "epss": 0.00498,
-   "percentile": 0.4431
+   "epss": 0.00835,
+   "percentile": 0.59491
   },
   "CVE-2026-147761": {
-   "epss": 0.02638,
-   "percentile": 0.86369
+   "epss": 0.02178,
+   "percentile": 0.83327
   },
   "CVE-2026-151084": {
    "epss": 0.01194,
-   "percentile": 0.69644
+   "percentile": 0.69654
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
-   "epss": 0.02296,
-   "percentile": 0.84181
+   "epss": 0.02784,
+   "percentile": 0.87144
   },
   "CVE-2026-152654": {
-   "epss": 0.00361,
-   "percentile": 0.31721
+   "epss": 0.00899,
+   "percentile": 0.61421
   },
   "CVE-2026-155310": {
-   "epss": 0.00185,
-   "percentile": 0.0818
+   "epss": 0.0025,
+   "percentile": 0.17134
   },
   "CVE-2026-155311": {
-   "epss": 0.00185,
-   "percentile": 0.0818
+   "epss": 0.00245,
+   "percentile": 0.16434
   },
   "CVE-2026-44031": {
    "epss": 0.00391,
-   "percentile": 0.3521
+   "percentile": 0.35138
   }
  },
  "kev_recent": [
