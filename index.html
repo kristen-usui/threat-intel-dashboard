@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIR-Driven Threat Intel Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%275%27 fill=%27%23ff8a3d%27/%3E%3C/svg%3E">
+<meta name="description" content="Threat intelligence news dashboard that scores public reporting against your priority intelligence requirements, flags collection gaps, corroborates stories across sources, enriches CVEs with CISA KEV and EPSS, and generates a daily brief.">
+<style>
+  :root {
+    --bg: #0c0d10; --panel: #14161b; --panel-2: #1b1e25; --border: #272b34; --line: #1f232b;
+    --text: #ecebe8; --muted: #8e939c; --accent: #ff8a3d; --accent-soft: rgba(255,138,61,.12);
+    --blue: #6cb6ff; --high: #ff6b5b; --med: #f2b84b; --low: #7d8590; --ok: #56c271; --violet: #b69cff;
+    --radius: 6px;
+    --sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 var(--sans); }
+  a { color: inherit; }
+  button { font: inherit; cursor: pointer; }
+  /* ---------- top bar ---------- */
+  .top { display: flex; align-items: center; gap: 18px; padding: 14px 24px; border-bottom: 1px solid var(--line); background: var(--panel); flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand .mark { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+  .brand h1 { margin: 0; font-size: 15px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .brand h1 span { color: var(--muted); font-weight: 600; }
+  .updated { font: 12px var(--mono); color: var(--muted); }
+  .top .spacer { flex: 1; }
+  .btn { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); padding: 7px 12px; font-weight: 600; font-size: 13px; }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #17100a; border-color: var(--accent); }
+  .btn.primary:hover { filter: brightness(1.08); }
+  .btn.small { padding: 3px 8px; font-size: 12px; }
+  .demo { background: var(--accent-soft); color: var(--accent); border-bottom: 1px solid rgba(255,138,61,.3); padding: 8px 24px; font-size: 13px; display: none; }
+  .demo.show { display: block; }
+  /* ---------- layout ---------- */
+  .layout { display: grid; grid-template-columns: 270px minmax(0, 1fr) 320px; gap: 0; min-height: calc(100vh - 60px); }
+  @media (max-width: 1200px) { .layout { grid-template-columns: 250px minmax(0, 1fr); } .rail { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--line); } }
+  @media (max-width: 760px) { .layout { grid-template-columns: minmax(0, 1fr); } .side { border-right: 0; border-bottom: 1px solid var(--line); } }
+  .side, .rail { padding: 18px 18px 30px; }
+  .side { border-right: 1px solid var(--line); }
+  .rail { border-left: 1px solid var(--line); }
+  .main { padding: 18px 24px 40px; }
+  h2 { font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; }
+  section + section { margin-top: 26px; }
+  /* ---------- PIR list ---------- */
+  .pir { display: block; width: 100%; text-align: left; background: transparent; border: 1px solid transparent; border-radius: var(--radius); padding: 8px 9px; color: var(--text); margin-bottom: 3px; }
+  .pir:hover { background: var(--panel); }
+  .pir.on { background: var(--panel-2); border-color: var(--border); }
+  .pir .row { display: flex; align-items: center; gap: 8px; }
+  .pir .nm { flex: 1; font-size: 13px; font-weight: 600; line-height: 1.3; }
+  .pir .ct { font: 600 12px var(--mono); color: var(--muted); }
+  .pri { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+  .pri.high { background: var(--high); } .pri.medium { background: var(--med); } .pri.low { background: var(--low); }
+  .gap { font-size: 11.5px; color: var(--med); margin: 3px 0 0 15px; }
+  .src { display: flex; justify-content: space-between; font-size: 12.5px; padding: 3px 0; color: var(--muted); }
+  .src b { font: 500 12px var(--mono); }
+  .src.fail { color: var(--high); }
+  /* ---------- filters ---------- */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  input[type=text], select, textarea { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius); padding: 7px 10px; font: inherit; font-size: 13px; }
+  input:focus, select:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .chips { display: inline-flex; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 2px; }
+  .chips button { background: transparent; border: 0; color: var(--muted); padding: 5px 10px; border-radius: 4px; font-size: 12.5px; font-weight: 600; }
+  .chips button.on { background: var(--panel-2); color: var(--text); box-shadow: inset 0 -2px 0 var(--accent); }
+  .count { font: 12px var(--mono); color: var(--muted); margin-left: auto; }
+  /* ---------- feed items ---------- */
+  .item { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 10px; position: relative; }
+  .item.st-reviewed { opacity: .55; }
+  .item.st-relevant { border-left: 3px solid var(--blue); }
+  .item.st-escalate { border-left: 3px solid var(--accent); }
+  .item .meta { display: flex; gap: 10px; align-items: center; font: 12px var(--mono); color: var(--muted); flex-wrap: wrap; }
+  .item .meta .rel { margin-left: auto; display: flex; align-items: center; gap: 6px; }
+  .relbar { width: 54px; height: 5px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+  .relbar span { display: block; height: 100%; background: var(--accent); }
+  .item h3 { margin: 6px 0 4px; font-size: 15.5px; line-height: 1.35; font-weight: 650; }
+  .item h3 a { text-decoration: none; }
+  .item h3 a:hover { text-decoration: underline; color: var(--accent); }
+  .item p { margin: 0; color: #c3c6cc; font-size: 13.5px; }
+  .tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 9px; }
+  .tag { font-size: 11.5px; font-weight: 600; padding: 2px 7px; border-radius: 4px; border: 1px solid var(--border); color: var(--muted); background: var(--bg); white-space: nowrap; }
+  .tag.pir-high { color: var(--high); border-color: rgba(255,107,91,.35); }
+  .tag.pir-medium { color: var(--med); border-color: rgba(242,184,75,.35); }
+  .tag.pir-low { color: var(--muted); }
+  .tag.cve { font-family: var(--mono); color: var(--text); text-decoration: none; }
+  .tag.cve:hover { border-color: var(--accent); }
+  .tag.kev { color: #17100a; background: var(--high); border-color: var(--high); }
+  .tag.ttp { font-family: var(--mono); color: var(--violet); border-color: rgba(182,156,255,.3); }
+  .tag.corr { color: var(--ok); border-color: rgba(86,194,113,.35); }
+  .triage { display: flex; gap: 6px; margin-top: 11px; align-items: center; flex-wrap: wrap; }
+  .triage button { background: transparent; border: 1px solid var(--border); color: var(--muted); border-radius: 4px; padding: 3px 9px; font-size: 12px; font-weight: 600; }
+  .triage button:hover { color: var(--text); border-color: var(--muted); }
+  .triage button.on[data-st="reviewed"] { color: var(--text); border-color: var(--muted); background: var(--panel-2); }
+  .triage button.on[data-st="relevant"] { color: #0c0d10; background: var(--blue); border-color: var(--blue); }
+  .triage button.on[data-st="escalate"] { color: #17100a; background: var(--accent); border-color: var(--accent); }
+  .note { width: 100%; margin-top: 8px; min-height: 52px; resize: vertical; display: none; }
+  .note.show { display: block; }
+  .empty { text-align: center; color: var(--muted); padding: 50px 10px; border: 1px dashed var(--border); border-radius: var(--radius); }
+  /* ---------- right rail ---------- */
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .cluster { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .cluster:last-child { border-bottom: 0; }
+  .cluster .t { font-size: 13px; font-weight: 600; line-height: 1.35; }
+  .cluster .s { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .kevrow { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+  .kevrow:last-child { border-bottom: 0; }
+  .kevrow code { font: 600 12px var(--mono); }
+  .kevrow .d { color: var(--muted); font: 11.5px var(--mono); text-align: right; }
+  .kevrow .p { grid-column: 1 / -1; color: var(--muted); }
+  .theme { display: flex; align-items: center; gap: 8px; font-size: 12.5px; padding: 4px 0; }
+  .theme .bar { flex: 1; height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+  .theme .bar span { display: block; height: 100%; background: var(--violet); }
+  .theme code { font: 600 11.5px var(--mono); color: var(--violet); min-width: 78px; }
+  .theme b { font: 500 12px var(--mono); color: var(--muted); min-width: 18px; text-align: right; }
+  .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .stat-row div { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 9px 10px; }
+  .stat-row b { display: block; font: 700 20px var(--mono); }
+  .stat-row span { font-size: 11.5px; color: var(--muted); }
+  /* ---------- modals ---------- */
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 0; width: min(820px, 94vw); max-height: 90vh; }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  .dh { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .dh h3 { margin: 0; font-size: 16px; }
+  .db { padding: 16px 20px; overflow-y: auto; max-height: calc(90vh - 130px); }
+  .df { display: flex; gap: 8px; justify-content: flex-end; padding: 12px 20px; border-top: 1px solid var(--line); align-items: center; }
+  .df .msg { margin-right: auto; font-size: 12.5px; color: var(--ok); }
+  label.f { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin: 10px 0 4px; text-transform: uppercase; letter-spacing: .05em; }
+  .brief { width: 100%; min-height: 360px; font: 12.5px/1.55 var(--mono); }
+  .pir-edit { display: grid; grid-template-columns: 1fr 110px 2fr auto; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .pir-edit input, .pir-edit select { width: 100%; }
+  .help { font-size: 12.5px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 12px; padding: 16px 24px 28px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand"><i class="mark"></i><h1>Threat Intel <span>Dashboard</span></h1></div>
+  <div class="updated" id="updated">Loading feed…</div>
+  <span class="spacer"></span>
+  <button class="btn" id="btn-pirs" type="button">Edit PIRs</button>
+  <button class="btn primary" id="btn-brief" type="button">Generate daily brief</button>
+</div>
+<div class="demo" id="demo">Showing <b>fictional demo data</b>. The GitHub Action replaces it with live public reporting on its first run.</div>
+
+<div class="layout">
+  <!-- ============ LEFT: PIRs + sources ============ -->
+  <aside class="side">
+    <section>
+      <h2>Intelligence requirements <button class="btn small" id="btn-pirs-2" type="button">Edit</button></h2>
+      <div id="pir-list"></div>
+    </section>
+    <section>
+      <h2>Collection sources</h2>
+      <div id="sources"></div>
+    </section>
+  </aside>
+
+  <!-- ============ CENTER: feed ============ -->
+  <main class="main">
+    <div class="filters">
+      <input type="text" id="q" placeholder="Search titles, CVEs, actors…" style="min-width:220px" aria-label="Search">
+      <div class="chips" id="window" role="group" aria-label="Time window">
+        <button type="button" data-w="24">24h</button><button type="button" data-w="72" class="on">72h</button><button type="button" data-w="168">7d</button><button type="button" data-w="0">All</button>
+      </div>
+      <div class="chips" id="status" role="group" aria-label="Triage status">
+        <button type="button" data-s="" class="on">All</button><button type="button" data-s="new">Untriaged</button><button type="button" data-s="relevant">Relevant</button><button type="button" data-s="escalate">Escalated</button>
+      </div>
+      <select id="sort" aria-label="Sort"><option value="rel">Sort: relevance</option><option value="new">Sort: newest</option></select>
+      <label style="font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center"><input type="checkbox" id="pir-only" checked style="accent-color:var(--accent)"> PIR matches only</label>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="feed"></div>
+  </main>
+
+  <!-- ============ RIGHT: analysis rail ============ -->
+  <aside class="rail">
+    <section>
+      <div class="stat-row" id="stats"></div>
+    </section>
+    <section>
+      <h2>Corroborated reporting</h2>
+      <div class="card" id="corr"></div>
+    </section>
+    <section>
+      <h2>New in CISA KEV</h2>
+      <div class="card" id="kev"></div>
+    </section>
+    <section>
+      <h2>Top techniques <span style="font-weight:600;letter-spacing:0;text-transform:none">suggested</span></h2>
+      <div class="card" id="themes"></div>
+    </section>
+  </aside>
+</div>
+
+<footer>
+  Aggregates public RSS/Atom feeds and shows short excerpts with links to the original reporting. CVE enrichment uses the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA KEV catalog</a> and <a href="https://www.first.org/epss/" target="_blank" rel="noopener">FIRST EPSS</a>. ATT&amp;CK and ATLAS tags are keyword-based suggestions, not analyst-confirmed mappings. PIRs, triage status and notes are stored only in your browser.
+</footer>
+
+<!-- ============ PIR editor ============ -->
+<dialog id="dlg-pirs" aria-labelledby="pirs-title">
+  <div class="dh"><h3 id="pirs-title">Priority intelligence requirements</h3><button class="btn small" type="button" data-close>✕</button></div>
+  <div class="db">
+    <p class="help">Each PIR is a question your organization needs answered. Items are matched on their keywords (case-insensitive; end a keyword with * to match variations, e.g. <code>impersonat*</code>). Priority sets how much a match raises an item's relevance score.</p>
+    <div id="pir-rows"></div>
+    <button class="btn small" type="button" id="pir-add">+ Add PIR</button>
+  </div>
+  <div class="df"><button class="btn" type="button" id="pir-reset">Reset to defaults</button><span class="spacer" style="flex:1"></span><button class="btn" type="button" data-close>Cancel</button><button class="btn primary" type="button" id="pir-save">Save PIRs</button></div>
+</dialog>
+
+<!-- ============ Brief ============ -->
+<dialog id="dlg-brief" aria-labelledby="brief-title">
+  <div class="dh"><h3 id="brief-title">Daily intelligence brief</h3><button class="btn small" type="button" data-close>✕</button></div>
+  <div class="db">
+    <p class="help">Built from items you marked <b>Escalate</b> and <b>Relevant</b>, grouped by PIR, plus new KEV additions and collection gaps. Write your bottom line up front (BLUF) below, then copy or download the brief.</p>
+    <label class="f" for="bluf">Bottom line up front</label>
+    <textarea id="bluf" style="width:100%;min-height:64px" placeholder="e.g. Active exploitation of an edge VPN flaw is the most urgent risk today; patching is underway…"></textarea>
+    <label class="f" for="brief-out">Brief (Markdown)</label>
+    <textarea id="brief-out" class="brief" readonly></textarea>
+  </div>
+  <div class="df"><span class="msg" id="brief-msg"></span><button class="btn" type="button" id="brief-dl">Download .md</button><button class="btn primary" type="button" id="brief-copy">Copy</button></div>
+</dialog>
+
+<script>
+/* =====================================================================
+   CONFIG
+   ===================================================================== */
+const DEFAULT_PIRS = [
+  { id: 'p1', name: 'Ransomware & extortion activity', priority: 'high', keywords: ['ransomware', 'extortion', 'data theft', 'leak site', 'encrypt*'] },
+  { id: 'p2', name: 'Threats to logistics & transportation', priority: 'high', keywords: ['logistics', 'shipping', 'freight', 'maritime', 'transportation', 'courier', 'carrier*'] },
+  { id: 'p3', name: 'Agentic AI & LLM threats', priority: 'high', keywords: ['ai agent*', 'agentic', 'prompt injection', 'llm*', 'mcp', 'model context protocol', 'jailbreak', 'deepfake*', 'ai assistant*', 'copilot', 'ai-generated'] },
+  { id: 'p4', name: 'Exploited edge & internet-facing vulnerabilities', priority: 'high', keywords: ['vpn', 'firewall', 'gateway*', 'edge device*', 'zero-day', 'actively exploited', 'kev', 'file transfer', 'remote management'] },
+  { id: 'p5', name: 'Phishing, BEC & identity attacks', priority: 'medium', keywords: ['phishing', 'bec', 'business email compromise', 'credential*', 'mfa', 'device code', 'session token*', 'infostealer*', 'impersonat*'] },
+  { id: 'p6', name: 'Software supply chain compromise', priority: 'medium', keywords: ['supply chain', 'npm', 'pypi', 'package*', 'dependenc*', 'maintainer*', 'build pipeline*', 'ci secrets'] },
+  { id: 'p7', name: 'Nation-state & APT activity', priority: 'medium', keywords: ['apt', 'state-sponsored', 'nation-state', 'espionage'] },
+  { id: 'p8', name: 'OT / ICS threats', priority: 'low', keywords: ['ics', 'scada', 'operational technology', 'plc*', 'industrial control'] },
+];
+const PRI_WEIGHT = { high: 3, medium: 2, low: 1 };
+const GAP_HOURS = 168; // a PIR with no matching reporting in 7 days is flagged as a collection gap
+
+// Keyword-based technique suggestions (ATT&CK enterprise and MITRE ATLAS)
+const TTP_RULES = [
+  { id: 'T1566',        name: 'Phishing',                          re: /\b(spear)?phish/i },
+  { id: 'T1190',        name: 'Exploit Public-Facing Application', re: /\bexploit/i, also: /\b(vpn|firewall|gateway|file transfer|edge|appliance|server|management interface)/i },
+  { id: 'T1486',        name: 'Data Encrypted for Impact',         re: /\bransomware\b|encrypted for impact/i },
+  { id: 'T1195',        name: 'Supply Chain Compromise',           re: /supply chain|trojanized package|\bnpm\b|\bpypi\b/i },
+  { id: 'T1078',        name: 'Valid Accounts',                    re: /valid accounts?|stolen credentials|credential stuffing|session cookies?/i },
+  { id: 'T1110',        name: 'Brute Force',                       re: /brute force|credential stuffing|password spray/i },
+  { id: 'T1003',        name: 'OS Credential Dumping',             re: /credential dumping|\blsass\b/i },
+  { id: 'T1528',        name: 'Steal Application Access Token',    re: /device code|session token|oauth token/i },
+  { id: 'T1021',        name: 'Remote Services',                   re: /\brdp\b|remote desktop|lateral movement/i },
+  { id: 'T1505.003',    name: 'Web Shell',                         re: /web ?shells?/i },
+  { id: 'T1053',        name: 'Scheduled Task/Job',                re: /scheduled tasks?/i },
+  { id: 'T1567',        name: 'Exfiltration Over Web Service',     re: /exfiltrat\w*.{0,40}(web services?|cloud storage)|(web services?|cloud storage).{0,40}exfiltrat/i },
+  { id: 'T1498',        name: 'Network Denial of Service',         re: /\bddos\b|denial of service/i },
+  { id: 'AML.T0051',    name: 'LLM Prompt Injection',              re: /prompt injection|hidden instructions/i },
+  { id: 'AML.T0054',    name: 'LLM Jailbreak',                     re: /jailbreak/i },
+  { id: 'AML.T0115.002',name: 'Publish Poisoned AI Agent Tools',   re: /(malicious|fake|poisoned) mcp|mcp server.{0,40}(steal|malicious|fake)/i },
+  { id: 'AML.T0080',    name: 'AI Agent Context Poisoning',        re: /memory poisoning|long-term memory/i },
+  { id: 'AML.T0088',    name: 'Generate Deepfakes',                re: /deepfake/i },
+];
+
+/* =====================================================================
+   STATE
+   ===================================================================== */
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } },
+};
+let FEED = null, ITEMS = [], NOW = Date.now();
+let pirs = store.get('tid-pirs', null) || structuredClone(DEFAULT_PIRS);
+let triage = store.get('tid-triage', {});          // { itemId: { st, note } }
+let ui = { q: '', w: 72, s: '', sort: 'rel', pir: '', pirOnly: true };
+
+/* =====================================================================
+   ANALYSIS
+   ===================================================================== */
+function kwRegex(k) {
+  const raw = k.trim().toLowerCase(); if (!raw) return null;
+  const wild = raw.endsWith('*');
+  const body = (wild ? raw.slice(0, -1) : raw).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+  return new RegExp('(^|[^a-z0-9])' + body + (wild ? '' : '(?![a-z0-9])'), 'i');
+}
+function compilePirs() { pirs.forEach(p => { p._re = p.keywords.map(kwRegex).filter(Boolean); }); }
+
+const STOP = new Set('the a an and or of to in on for with by from via is are be as at its it this that new after over into now under up out says said'.split(' '));
+const tokens = t => new Set(t.toLowerCase().replace(/[^a-z0-9\- ]/g, ' ').split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)));
+const jaccard = (a, b) => { let n = 0; a.forEach(x => { if (b.has(x)) n++; }); return n / (a.size + b.size - n || 1); };
+
+function analyze() {
+  compilePirs();
+  const info = FEED.cve_info || {};
+  ITEMS = FEED.items.map(it => {
+    const text = it.title + ' ' + it.summary;
+    const pm = pirs.filter(p => p._re.some(r => r.test(text)));
+    const ttps = TTP_RULES.filter(r => r.re.test(text) && (!r.also || r.also.test(text)));
+    const age = (NOW - Date.parse(it.published)) / 36e5;
+    return { ...it, pirs: pm, ttps, age, tok: tokens(it.title), cluster: null };
+  });
+  // Corroboration: link items that share a CVE or have very similar titles, then group.
+  const parent = ITEMS.map((_, i) => i);
+  const find = i => (parent[i] === i ? i : (parent[i] = find(parent[i])));
+  const union = (a, b) => { parent[find(a)] = find(b); };
+  for (let i = 0; i < ITEMS.length; i++) for (let j = i + 1; j < ITEMS.length; j++) {
+    const A = ITEMS[i], B = ITEMS[j];
+    if (A.source === B.source) continue;
+    if (A.cves.some(c => B.cves.includes(c)) || jaccard(A.tok, B.tok) >= 0.34) union(i, j);
+  }
+  const groups = {};
+  ITEMS.forEach((it, i) => { (groups[find(i)] ||= []).push(it); });
+  CLUSTERS = Object.values(groups).filter(g => new Set(g.map(x => x.source)).size > 1)
+    .map(g => ({ items: g.sort((a, b) => a.age - b.age), sources: [...new Set(g.map(x => x.source))], cves: [...new Set(g.flatMap(x => x.cves))] }))
+    .sort((a, b) => b.sources.length - a.sources.length || a.items[0].age - b.items[0].age);
+  CLUSTERS.forEach(c => c.items.forEach(it => { it.cluster = c; }));
+  // Relevance score (0–10): PIR priority + KEV + EPSS + corroboration + source tier + recency
+  ITEMS.forEach(it => {
+    let s = it.pirs.reduce((a, p) => a + PRI_WEIGHT[p.priority], 0);
+    s = Math.min(s, 5);
+    if (it.cves.some(c => info[c] && info[c].kev)) s += 2;
+    else if (it.cves.some(c => info[c] && info[c].epss >= 0.1)) s += 1;
+    if (it.cluster) s += Math.min(it.cluster.sources.length - 1, 2);
+    if (it.tier === 1) s += 0.5;
+    if (it.age <= 24) s += 0.5;
+    it.score = Math.min(10, Math.round(s * 10) / 10);
+  });
+}
+let CLUSTERS = [];
+
+/* =====================================================================
+   RENDER
+   ===================================================================== */
+const ago = h => h < 1 ? Math.max(1, Math.round(h * 60)) + 'm ago' : h < 48 ? Math.round(h) + 'h ago' : Math.round(h / 24) + 'd ago';
+const stOf = id => (triage[id] && triage[id].st) || '';
+
+function visibleItems() {
+  const q = ui.q.trim().toLowerCase();
+  return ITEMS.filter(it => {
+    if (ui.w && it.age > ui.w) return false;
+    if (ui.pirOnly && !it.pirs.length && !ui.pir) return false;
+    if (ui.pir && !it.pirs.some(p => p.id === ui.pir)) return false;
+    const st = stOf(it.id);
+    if (ui.s === 'new' && st) return false;
+    if (ui.s && ui.s !== 'new' && st !== ui.s) return false;
+    if (q && !(it.title + ' ' + it.summary + ' ' + it.source + ' ' + it.cves.join(' ')).toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a, b) => ui.sort === 'new' ? a.age - b.age : (b.score - a.score) || (a.age - b.age));
+}
+
+function itemHtml(it) {
+  const info = FEED.cve_info || {};
+  const st = stOf(it.id), note = (triage[it.id] && triage[it.id].note) || '';
+  const cveTags = it.cves.map(c => {
+    const i = info[c] || {};
+    const bits = [i.kev ? 'KEV' : '', i.epss != null ? 'EPSS ' + (i.epss * 100).toFixed(i.epss < 0.1 ? 1 : 0) + '%' : ''].filter(Boolean).join(' · ');
+    return `<a class="tag cve ${i.kev ? 'kev' : ''}" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener" title="${i.ransomware ? 'Known ransomware use' : ''}">${esc(c)}${bits ? ' · ' + bits : ''}</a>`;
+  }).join('');
+  return `<article class="item ${st ? 'st-' + st : ''}" data-id="${it.id}">
+    <div class="meta"><span>${esc(it.source)}</span><span>${ago(it.age)}</span>
+      <span class="rel" title="Relevance score based on PIR priority, KEV/EPSS, corroboration, source tier and recency">REL ${it.score.toFixed(1)} <span class="relbar"><span style="width:${it.score * 10}%"></span></span></span></div>
+    <h3><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+    <p>${esc(it.summary)}</p>
+    <div class="tags">
+      ${it.pirs.map(p => `<span class="tag pir-${p.priority}">${esc(p.name)}</span>`).join('')}
+      ${it.cluster ? `<span class="tag corr" title="${esc(it.cluster.sources.join(', '))}">✓ ${it.cluster.sources.length} sources</span>` : ''}
+      ${cveTags}
+      ${it.ttps.map(t => `<span class="tag ttp" title="Suggested: ${esc(t.name)}">${t.id}</span>`).join('')}
+    </div>
+    <div class="triage">
+      ${[['reviewed', 'Reviewed'], ['relevant', 'Relevant'], ['escalate', 'Escalate']].map(([s, l]) => `<button type="button" data-st="${s}" class="${st === s ? 'on' : ''}">${l}</button>`).join('')}
+      <button type="button" data-act="note">${note ? 'Edit note' : 'Add note'}</button>
+    </div>
+    <textarea class="note ${note ? 'show' : ''}" placeholder="Analyst note: impact to us, actions taken, owner…" aria-label="Analyst note">${esc(note)}</textarea>
+  </article>`;
+}
+
+function renderFeed() {
+  const v = visibleItems();
+  $('count').textContent = `${v.length} of ${ITEMS.length} items`;
+  $('feed').innerHTML = v.length ? v.map(itemHtml).join('')
+    : `<div class="empty">No items match these filters.${ui.pirOnly ? ' Try unchecking “PIR matches only” or widening the time window.' : ''}</div>`;
+}
+
+function renderSide() {
+  $('pir-list').innerHTML = `<button type="button" class="pir ${ui.pir ? '' : 'on'}" data-pir=""><div class="row"><span class="nm">All requirements</span><span class="ct">${ITEMS.filter(i => i.pirs.length && (!ui.w || i.age <= ui.w)).length}</span></div></button>` +
+    pirs.map(p => {
+      const inWin = ITEMS.filter(i => i.pirs.includes(p) && (!ui.w || i.age <= ui.w)).length;
+      const recent = ITEMS.filter(i => i.pirs.includes(p) && i.age <= GAP_HOURS).length;
+      return `<button type="button" class="pir ${ui.pir === p.id ? 'on' : ''}" data-pir="${p.id}" title="${esc(p.keywords.join(', '))}">
+        <div class="row"><i class="pri ${p.priority}"></i><span class="nm">${esc(p.name)}</span><span class="ct">${inWin}</span></div>
+        ${recent ? '' : '<div class="gap">⚠ Collection gap: no reporting in 7 days</div>'}</button>`;
+    }).join('');
+  $('sources').innerHTML = (FEED.sources || []).map(s =>
+    `<div class="src ${s.ok ? '' : 'fail'}" title="${esc(s.error || '')}"><span>${s.ok ? '●' : '✕'} ${esc(s.name)}</span><b>${s.ok ? s.count : 'failed'}</b></div>`).join('') || '<div class="help">No sources configured.</div>';
+}
+
+function renderRail() {
+  const win = ITEMS.filter(i => !ui.w || i.age <= ui.w);
+  const kevCves = new Set(win.flatMap(i => i.cves).filter(c => (FEED.cve_info[c] || {}).kev));
+  $('stats').innerHTML = `<div><b>${win.length}</b><span>items</span></div><div><b>${win.filter(i => i.pirs.some(p => p.priority === 'high')).length}</b><span>high-PIR</span></div><div><b>${kevCves.size}</b><span>KEV CVEs</span></div>`;
+  const cl = CLUSTERS.filter(c => !ui.w || c.items[0].age <= ui.w).slice(0, 6);
+  $('corr').innerHTML = cl.length ? cl.map(c => `<div class="cluster"><div class="t">${esc(c.items[0].title)}</div>
+    <div class="s">✓ ${c.sources.length} sources: ${esc(c.sources.join(', '))}${c.cves.length ? ' · ' + c.cves.map(esc).join(', ') : ''}</div></div>`).join('')
+    : '<div class="help">No stories reported by more than one source in this window.</div>';
+  const kev = (FEED.kev_recent || []).slice(0, 8);
+  $('kev').innerHTML = kev.length ? kev.map(k => `<div class="kevrow"><code>${esc(k.cve)}</code><span class="d">${esc(k.dateAdded)}</span><span class="p">${esc(k.vendor)} ${esc(k.product)}${k.ransomware ? ' · <span style="color:var(--high)">ransomware use</span>' : ''}</span></div>`).join('')
+    : '<div class="help">No KEV additions in the retention window.</div>';
+  const counts = {};
+  win.forEach(i => i.ttps.forEach(t => { counts[t.id] = (counts[t.id] || { t, n: 0 }); counts[t.id].n++; }));
+  const top = Object.values(counts).sort((a, b) => b.n - a.n).slice(0, 8);
+  const max = top.length ? top[0].n : 1;
+  $('themes').innerHTML = top.length ? top.map(({ t, n }) => `<div class="theme" title="${esc(t.name)}"><code>${t.id}</code><span class="bar"><span style="width:${(n / max) * 100}%"></span></span><b>${n}</b></div>`).join('')
+    : '<div class="help">No technique keywords in this window.</div>';
+}
+
+function renderAll() { renderSide(); renderFeed(); renderRail(); }
+
+/* =====================================================================
+   TRIAGE + BRIEF
+   ===================================================================== */
+function setTriage(id, patch) {
+  const cur = triage[id] || { st: '', note: '' };
+  const next = { ...cur, ...patch };
+  if (!next.st && !next.note) delete triage[id]; else triage[id] = next;
+  store.set('tid-triage', triage);
+}
+
+function buildBrief() {
+  const info = FEED.cve_info || {};
+  const d0 = new Date(), date = `${d0.getFullYear()}-${String(d0.getMonth() + 1).padStart(2, '0')}-${String(d0.getDate()).padStart(2, '0')}`;
+  const esc2 = s => String(s).replace(/\s+/g, ' ').trim();
+  const cveLine = it => it.cves.length ? '  - CVEs: ' + it.cves.map(c => { const i = info[c] || {}; return c + (i.kev ? ' (CISA KEV' + (i.ransomware ? ', ransomware use' : '') + ')' : '') + (i.epss != null ? ` EPSS ${(i.epss * 100).toFixed(1)}%` : ''); }).join('; ') : '';
+  const line = (it, withNote) => [
+    `- **${esc2(it.title)}** (${it.source}, ${it.published.slice(0, 10)}): ${it.link}`,
+    it.cluster ? `  - Corroborated by ${it.cluster.sources.length} sources` : '',
+    cveLine(it),
+    withNote && triage[it.id] && triage[it.id].note ? `  - Analyst note: ${esc2(triage[it.id].note)}` : '',
+  ].filter(Boolean).join('\n');
+  const esc_ = ITEMS.filter(i => stOf(i.id) === 'escalate').sort((a, b) => b.score - a.score);
+  const rel = ITEMS.filter(i => stOf(i.id) === 'relevant').sort((a, b) => b.score - a.score);
+  const out = [`# Daily Threat Intelligence Brief: ${date}`, '',
+    `**Feed updated:** ${FEED.generated.replace('T', ' ').slice(0, 16)} UTC · **Sources:** ${(FEED.sources || []).filter(s => s.ok).length} · **Items triaged:** ${Object.keys(triage).length}`, '',
+    '## Bottom line up front', '', $('bluf').value.trim() || '_Analyst to complete._', ''];
+  out.push('## Key items (escalated)', '');
+  if (!esc_.length) out.push('_No items escalated._', '');
+  const grouped = {};
+  esc_.forEach(it => { const k = it.pirs[0] ? it.pirs[0].name : 'Other'; (grouped[k] ||= []).push(it); });
+  for (const [k, list] of Object.entries(grouped)) { out.push(`### ${k}`, ''); list.forEach(it => out.push(line(it, true))); out.push(''); }
+  out.push('## Also relevant', '');
+  out.push(rel.length ? rel.map(it => line(it, true)).join('\n') : '_None._', '');
+  const kev = (FEED.kev_recent || []).filter(k => (NOW - Date.parse(k.dateAdded)) / 36e5 <= 168);
+  out.push('## Newly added to CISA KEV (7 days)', '');
+  out.push(kev.length ? kev.map(k => `- ${k.cve}: ${k.vendor} ${k.product} (added ${k.dateAdded})${k.ransomware ? ', known ransomware use' : ''}`).join('\n') : '_None._', '');
+  const gaps = pirs.filter(p => !ITEMS.some(i => i.pirs.includes(p) && i.age <= GAP_HOURS));
+  out.push('## Collection gaps', '');
+  out.push(gaps.length ? gaps.map(p => `- **${p.name}** (${p.priority}): no matching reporting in the last 7 days. Consider adding sources.`).join('\n') : '_No gaps: every PIR had reporting in the last 7 days._', '');
+  out.push('---', '_Generated with the PIR-Driven Threat Intel Dashboard. Technique tags are keyword-based suggestions._');
+  $('brief-out').value = out.join('\n');
+}
+
+/* =====================================================================
+   PIR EDITOR
+   ===================================================================== */
+function pirRow(p) {
+  return `<div class="pir-edit" data-id="${esc(p.id)}">
+    <input type="text" value="${esc(p.name)}" data-f="name" aria-label="PIR name" placeholder="Requirement">
+    <select data-f="priority" aria-label="Priority">${['high', 'medium', 'low'].map(x => `<option ${p.priority === x ? 'selected' : ''}>${x}</option>`).join('')}</select>
+    <input type="text" value="${esc(p.keywords.join(', '))}" data-f="keywords" aria-label="Keywords" placeholder="keyword, phrase, prefix*">
+    <button class="btn small" type="button" data-del aria-label="Remove PIR">✕</button></div>`;
+}
+function openPirs() { $('pir-rows').innerHTML = pirs.map(pirRow).join(''); $('dlg-pirs').showModal(); }
+
+/* =====================================================================
+   EVENTS
+   ===================================================================== */
+document.addEventListener('click', e => {
+  const t = e.target;
+  if (t.closest('[data-close]')) { t.closest('dialog').close(); return; }
+  const pirBtn = t.closest('.pir'); if (pirBtn) { ui.pir = pirBtn.dataset.pir; renderAll(); return; }
+  const w = t.closest('#window button'); if (w) { ui.w = +w.dataset.w; document.querySelectorAll('#window button').forEach(b => b.classList.toggle('on', b === w)); renderAll(); return; }
+  const s = t.closest('#status button'); if (s) { ui.s = s.dataset.s; document.querySelectorAll('#status button').forEach(b => b.classList.toggle('on', b === s)); renderFeed(); return; }
+  const tri = t.closest('.triage button');
+  if (tri) {
+    const art = tri.closest('.item'), id = art.dataset.id;
+    if (tri.dataset.act === 'note') { const n = art.querySelector('.note'); n.classList.add('show'); n.focus(); return; }
+    const st = stOf(id) === tri.dataset.st ? '' : tri.dataset.st;
+    setTriage(id, { st });
+    art.className = 'item' + (st ? ' st-' + st : '');
+    art.querySelectorAll('.triage button[data-st]').forEach(b => b.classList.toggle('on', b.dataset.st === st));
+    return;
+  }
+  if (t.closest('[data-del]')) { t.closest('.pir-edit').remove(); return; }
+});
+document.addEventListener('input', e => {
+  if (e.target.classList.contains('note')) { setTriage(e.target.closest('.item').dataset.id, { note: e.target.value }); }
+  if (e.target.id === 'bluf') buildBrief();
+});
+$('q').addEventListener('input', e => { ui.q = e.target.value; renderFeed(); });
+$('sort').addEventListener('change', e => { ui.sort = e.target.value; renderFeed(); });
+$('pir-only').addEventListener('change', e => { ui.pirOnly = e.target.checked; renderFeed(); });
+$('btn-pirs').addEventListener('click', openPirs);
+$('btn-pirs-2').addEventListener('click', openPirs);
+$('pir-add').addEventListener('click', () => $('pir-rows').insertAdjacentHTML('beforeend', pirRow({ id: 'p' + Date.now(), name: '', priority: 'medium', keywords: [] })));
+$('pir-reset').addEventListener('click', () => { $('pir-rows').innerHTML = DEFAULT_PIRS.map(pirRow).join(''); });
+$('pir-save').addEventListener('click', () => {
+  pirs = [...document.querySelectorAll('.pir-edit')].map(r => ({
+    id: r.dataset.id,
+    name: r.querySelector('[data-f=name]').value.trim(),
+    priority: r.querySelector('[data-f=priority]').value,
+    keywords: r.querySelector('[data-f=keywords]').value.split(',').map(k => k.trim()).filter(Boolean),
+  })).filter(p => p.name && p.keywords.length);
+  store.set('tid-pirs', pirs.map(({ _re, ...p }) => p));
+  if (ui.pir && !pirs.some(p => p.id === ui.pir)) ui.pir = '';
+  $('dlg-pirs').close(); analyze(); renderAll();
+});
+$('btn-brief').addEventListener('click', () => { buildBrief(); $('brief-msg').textContent = ''; $('dlg-brief').showModal(); });
+$('brief-copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('brief-out').value); $('brief-msg').textContent = 'Copied to clipboard.'; }
+  catch (e) { $('brief-out').select(); $('brief-msg').textContent = 'Select-all done; press Ctrl/Cmd+C to copy.'; }
+});
+$('brief-dl').addEventListener('click', () => {
+  const url = URL.createObjectURL(new Blob([$('brief-out').value], { type: 'text/markdown' }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: `threat-brief-${new Date().toLocaleDateString('en-CA')}.md` });
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 0);
+});
+
+/* =====================================================================
+   LOAD
+   ===================================================================== */
+async function load() {
+  try {
+    const res = await fetch('data/feed.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    FEED = await res.json();
+  } catch (e) {
+    $('updated').textContent = 'Feed unavailable';
+    $('feed').innerHTML = `<div class="empty">Couldn't load <code>data/feed.json</code>. Open this page from GitHub Pages or a local web server; browsers block loading it from a file opened directly.</div>`;
+    return;
+  }
+  // Demo data is pinned to its own timestamp so it always looks current.
+  NOW = FEED.demo ? Date.parse(FEED.generated) : Date.now();
+  $('demo').classList.toggle('show', !!FEED.demo);
+  const gen = Date.parse(FEED.generated);
+  $('updated').textContent = `Updated ${FEED.demo ? 'demo' : ago((Date.now() - gen) / 36e5)} · ${FEED.items.length} items · ${FEED.retention_days || 14}-day window`;
+  analyze(); renderAll();
+}
+load();
+window.TID = { analyze: () => ITEMS, clusters: () => CLUSTERS, buildBrief };
+</script>
+</body>
+</html>

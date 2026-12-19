@@ -1,0 +1,15 @@
+{
+  "_comment": "Public security news and research feeds. Add, remove or disable sources here. 'tier' 1 = primary/government or vendor research, 2 = security news.",
+  "feeds": [
+    { "name": "CISA Advisories",           "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",           "tier": 1 },
+    { "name": "Microsoft Security Blog",   "url": "https://www.microsoft.com/en-us/security/blog/feed/",              "tier": 1 },
+    { "name": "Unit 42",                   "url": "https://unit42.paloaltonetworks.com/feed/",                        "tier": 1 },
+    { "name": "Cisco Talos",               "url": "https://blog.talosintelligence.com/rss/",                          "tier": 1 },
+    { "name": "Securelist (Kaspersky)",    "url": "https://securelist.com/feed/",                                     "tier": 1 },
+    { "name": "The DFIR Report",           "url": "https://thedfirreport.com/feed/",                                  "tier": 1 },
+    { "name": "SANS Internet Storm Center", "url": "https://isc.sans.edu/rssfeed_full.xml",                          "tier": 1 },
+    { "name": "BleepingComputer",          "url": "https://www.bleepingcomputer.com/feed/",                           "tier": 2 },
+    { "name": "The Hacker News",           "url": "https://feeds.feedburner.com/TheHackersNews",                      "tier": 2 },
+    { "name": "Krebs on Security",         "url": "https://krebsonsecurity.com/feed/",                                "tier": 2 }
+  ]
+}

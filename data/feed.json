@@ -1,0 +1,365 @@
+{
+ "generated": "2026-12-18T20:00:00Z",
+ "demo": true,
+ "retention_days": 14,
+ "sources": [
+  {
+   "name": "Demo Government Advisories",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "name": "Demo Vendor Research",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "name": "Demo Security News",
+   "ok": true,
+   "count": 8
+  },
+  {
+   "name": "Demo Incident Reports",
+   "ok": true,
+   "count": 4
+  }
+ ],
+ "enrichment": {
+  "kev_ok": true,
+  "kev_error": null,
+  "epss_error": null
+ },
+ "items": [
+  {
+   "id": "f4cfc696aa38bd68",
+   "title": "Advisory: Exploitation of Contoso Edge VPN gateway flaw CVE-2099-10001",
+   "link": "https://example.com/government/0",
+   "summary": "Threat actors are exploiting an authentication bypass in Contoso Edge VPN appliances. Organizations should patch internet-facing gateways immediately and hunt for webshells.",
+   "source": "Demo Government Advisories",
+   "tier": 1,
+   "published": "2026-12-18T17:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10001"
+   ]
+  },
+  {
+   "id": "c559464522193985",
+   "title": "Contoso VPN zero-day under mass exploitation, patch now",
+   "link": "https://example.com/security/0",
+   "summary": "Attackers are scanning for Contoso Edge VPN gateways vulnerable to CVE-2099-10001, an authentication bypass now added to the KEV catalog.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-18T15:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10001"
+   ]
+  },
+  {
+   "id": "2900b1eb0c9450fb",
+   "title": "Prompt injection in AI coding agents leads to secret exfiltration",
+   "link": "https://example.com/vendor/1",
+   "summary": "Hidden instructions in a repository README caused an AI coding agent to read environment files and send API keys to an attacker-controlled endpoint via a tool call.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-18T14:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "c59b65ff137b29f6",
+   "title": "Business email compromise campaign impersonates freight carriers",
+   "link": "https://example.com/security/2",
+   "summary": "A BEC campaign is spoofing freight and shipping carriers with invoice-change requests. Victims were asked to update payment details for overdue shipments.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-18T12:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "4a50268e001eaf66",
+   "title": "Ember Lynx ransomware affiliates pivot to logistics and freight companies",
+   "link": "https://example.com/vendor/0",
+   "summary": "Our researchers observed Ember Lynx affiliates targeting logistics, shipping and freight operators, gaining initial access through VPN exploitation and valid accounts before deploying ransomware.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-18T11:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "c6e9a9f74a9c77a3",
+   "title": "Malicious MCP server on public registry steals cloud credentials",
+   "link": "https://example.com/security/1",
+   "summary": "A fake MCP server posing as a productivity tool harvested cloud tokens from developers' AI agents. The package was removed after reports from researchers.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-18T09:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "250f376c44aa11a0",
+   "title": "From VPN to ransomware in 36 hours: an intrusion walkthrough",
+   "link": "https://example.com/incident/0",
+   "summary": "Initial access via CVE-2099-10001 on an edge VPN appliance, credential dumping with LSASS access, lateral movement over RDP, and data encrypted for impact across a transportation company's file servers.",
+   "source": "Demo Incident Reports",
+   "tier": 2,
+   "published": "2026-12-18T06:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10001"
+   ]
+  },
+  {
+   "id": "a8a42e49218760c6",
+   "title": "Joint guidance on securing AI agents and LLM integrations",
+   "link": "https://example.com/government/1",
+   "summary": "New guidance recommends least-privilege tool access for AI agents, human approval for high-impact actions, and treating retrieved content as untrusted to reduce prompt injection risk.",
+   "source": "Demo Government Advisories",
+   "tier": 1,
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "5d390442422153b5",
+   "title": "Phishing kit abuses device code authentication to hijack accounts",
+   "link": "https://example.com/incident/1",
+   "summary": "Operators of a phishing-as-a-service kit are abusing device code login flows. Users who enter the code grant the attacker a valid session token, bypassing MFA.",
+   "source": "Demo Incident Reports",
+   "tier": 2,
+   "published": "2026-12-17T18:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "c342d59b295ed4e9",
+   "title": "Agentic AI threats: memory poisoning observed against enterprise assistants",
+   "link": "https://example.com/vendor/2",
+   "summary": "Attackers planted instructions that persisted in an AI assistant's long-term memory, influencing later sessions. We map the activity to MITRE ATLAS techniques and share detections.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-17T14:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "8623dae51c902689",
+   "title": "Fabrikam npm package compromised in supply chain attack",
+   "link": "https://example.com/security/3",
+   "summary": "A popular Fabrikam npm library was hijacked and a malicious version published, stealing CI secrets. Developers should audit lockfiles and rotate tokens.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-17T04:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "331badc890e4efd6",
+   "title": "Supply chain compromise spreads through hijacked maintainer accounts",
+   "link": "https://example.com/vendor/3",
+   "summary": "Attackers compromised maintainer accounts to publish trojanized packages, including the Fabrikam library, targeting build pipelines and CI credentials.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "7b7acfe4e415f3cc",
+   "title": "Advisory: Northwind file transfer server SQL injection CVE-2099-10002",
+   "link": "https://example.com/government/2",
+   "summary": "A SQL injection flaw in Northwind file transfer servers allows remote code execution. Data theft extortion groups have historically targeted this product class.",
+   "source": "Demo Government Advisories",
+   "tier": 1,
+   "published": "2026-12-16T18:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10002"
+   ]
+  },
+  {
+   "id": "b9db7217a9da95f8",
+   "title": "Extortion group claims data theft via Northwind file transfer bug",
+   "link": "https://example.com/security/4",
+   "summary": "A data theft extortion group says it stole data from dozens of organizations by exploiting CVE-2099-10002 in Northwind file transfer servers.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-16T16:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10002"
+   ]
+  },
+  {
+   "id": "67016821214de3a8",
+   "title": "State-sponsored APT Glass Heron targets maritime and shipping firms",
+   "link": "https://example.com/vendor/4",
+   "summary": "A state-sponsored espionage group tracked as Glass Heron is conducting spearphishing against maritime, port and shipping organizations, deploying a custom backdoor.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-15T22:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "d5471b5738e41e68",
+   "title": "Glass Heron backdoor uses cloud storage for command and control",
+   "link": "https://example.com/incident/2",
+   "summary": "The backdoor exfiltrates collected files over web services and uses scheduled tasks for persistence. We share IOCs and hunting queries.",
+   "source": "Demo Incident Reports",
+   "tier": 2,
+   "published": "2026-12-15T02:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "a13ab39281d2a8e5",
+   "title": "Critical flaw in Contoso firewall management interface CVE-2099-10003",
+   "link": "https://example.com/security/5",
+   "summary": "Contoso disclosed a critical command injection flaw in its firewall management interface. No exploitation has been reported yet.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-14T16:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10003"
+   ]
+  },
+  {
+   "id": "f632d8a93f735775",
+   "title": "Routine update: monthly patch release summary",
+   "link": "https://example.com/government/3",
+   "summary": "Summary of this month's security updates across major vendors, including several remote code execution fixes.",
+   "source": "Demo Government Advisories",
+   "tier": 1,
+   "published": "2026-12-13T20:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "d5950fa95234819f",
+   "title": "Credential stuffing wave hits retail loyalty accounts",
+   "link": "https://example.com/security/6",
+   "summary": "Attackers are using leaked passwords in brute force and credential stuffing attacks against retail loyalty programs.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-13T10:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "3bd71b286c346658",
+   "title": "Infostealer logs fuel initial access broker market",
+   "link": "https://example.com/vendor/5",
+   "summary": "Stolen session cookies and credentials from infostealer malware are being sold by initial access brokers, enabling valid account abuse.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-12T14:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "c92a5f10f7d36e6b",
+   "title": "DDoS extortion campaign targets online booking platforms",
+   "link": "https://example.com/incident/3",
+   "summary": "A network denial of service campaign targeted travel booking sites, with attackers demanding payment to stop the attacks.",
+   "source": "Demo Incident Reports",
+   "tier": 2,
+   "published": "2026-12-11T18:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "34f143df06ece0c9",
+   "title": "AI-generated voice deepfakes used in executive impersonation fraud",
+   "link": "https://example.com/security/7",
+   "summary": "Fraudsters used voice deepfakes of executives to pressure finance staff into approving urgent wire transfers.",
+   "source": "Demo Security News",
+   "tier": 2,
+   "published": "2026-12-10T12:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "634db1c8eb3aed0a",
+   "title": "Hunting LLM jailbreak attempts in enterprise AI gateways",
+   "link": "https://example.com/vendor/6",
+   "summary": "We analyzed jailbreak and prompt injection attempts seen at AI gateways and share detection ideas for security teams.",
+   "source": "Demo Vendor Research",
+   "tier": 1,
+   "published": "2026-12-09T06:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": []
+  },
+  {
+   "id": "2c8966a5ef1e2dcc",
+   "title": "KEV update: three vulnerabilities added including CVE-2099-10004",
+   "link": "https://example.com/government/4",
+   "summary": "Three vulnerabilities were added to the catalog based on evidence of active exploitation, including CVE-2099-10004 in a Fabrikam remote management tool.",
+   "source": "Demo Government Advisories",
+   "tier": 1,
+   "published": "2026-12-08T00:00:00Z",
+   "first_seen": "2026-12-18T20:00:00Z",
+   "cves": [
+    "CVE-2099-10004"
+   ]
+  }
+ ],
+ "cve_info": {
+  "CVE-2099-10001": {
+   "kev": true,
+   "kev_added": "2026-12-18",
+   "ransomware": true,
+   "epss": 0.9412,
+   "percentile": 0.9991
+  },
+  "CVE-2099-10002": {
+   "kev": true,
+   "kev_added": "2026-12-16",
+   "ransomware": false,
+   "epss": 0.623,
+   "percentile": 0.987
+  },
+  "CVE-2099-10003": {
+   "epss": 0.041,
+   "percentile": 0.882
+  },
+  "CVE-2099-10004": {
+   "kev": true,
+   "kev_added": "2026-12-08",
+   "ransomware": false,
+   "epss": 0.215,
+   "percentile": 0.96
+  }
+ },
+ "kev_recent": [
+  {
+   "cve": "CVE-2099-10001",
+   "dateAdded": "2026-12-18",
+   "vendor": "Contoso",
+   "product": "Edge VPN",
+   "name": "Contoso Edge VPN Authentication Bypass",
+   "ransomware": true
+  },
+  {
+   "cve": "CVE-2099-10002",
+   "dateAdded": "2026-12-16",
+   "vendor": "Northwind",
+   "product": "File Transfer Server",
+   "name": "Northwind File Transfer SQL Injection",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2099-10004",
+   "dateAdded": "2026-12-08",
+   "vendor": "Fabrikam",
+   "product": "Remote Management",
+   "name": "Fabrikam Remote Management Missing Authentication",
+   "ransomware": false
+  }
+ ]
+}

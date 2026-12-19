@@ -1,0 +1,24 @@
+{
+  "feeds": [
+    {
+      "name": "Demo Government Advisories",
+      "url": "https://example.com/demo-government-advisories.xml",
+      "tier": 1
+    },
+    {
+      "name": "Demo Vendor Research",
+      "url": "https://example.com/demo-vendor-research.xml",
+      "tier": 1
+    },
+    {
+      "name": "Demo Security News",
+      "url": "https://example.com/demo-security-news.xml",
+      "tier": 2
+    },
+    {
+      "name": "Demo Incident Reports",
+      "url": "https://example.com/demo-incident-reports.xml",
+      "tier": 2
+    }
+  ]
+}
