@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:56:04.376212Z",
+ "generated": "2026-12-20T17:00:39.490779Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "4821c124774d3cc3",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-20T15:26:44Z",
+   "first_seen": "2026-12-20T17:00:39.490779Z",
+   "cves": []
+  },
   {
    "id": "7aa8f2228cb7987a",
    "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
@@ -1738,22 +1749,22 @@
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.99784,
-   "percentile": 0.99956
+   "epss": 0.99844,
+   "percentile": 0.99961
   },
   "CVE-2022-26771": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.87216
+   "percentile": 0.87224
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83836
+   "percentile": 0.83845
   },
   "CVE-2026-105519": {
    "kev": true,
@@ -1771,11 +1782,11 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.01303,
-   "percentile": 0.72049
+   "percentile": 0.72066
   },
   "CVE-2026-123793": {
    "epss": 0.00913,
-   "percentile": 0.61877
+   "percentile": 0.61899
   },
   "CVE-2026-123903": {
    "kev": true,
@@ -1786,56 +1797,56 @@
   },
   "CVE-2026-125131": {
    "epss": 0.00443,
-   "percentile": 0.4009
+   "percentile": 0.40114
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
-   "percentile": 0.85572
+   "percentile": 0.85578
   },
   "CVE-2026-131524": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.09849,
-   "percentile": 0.95783
+   "percentile": 0.95787
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
-   "epss": 0.02388,
-   "percentile": 0.84836
+   "epss": 0.02714,
+   "percentile": 0.86804
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.3911
+   "percentile": 0.39127
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57135
+   "percentile": 0.57158
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.6086
+   "percentile": 0.60883
   },
   "CVE-2026-138442": {
    "epss": 0.01582,
-   "percentile": 0.76885
+   "percentile": 0.76896
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.57874
+   "percentile": 0.57899
   },
   "CVE-2026-141110": {
    "epss": 0.00979,
-   "percentile": 0.63964
+   "percentile": 0.63987
   },
   "CVE-2026-142119": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
    "epss": 0.32436,
-   "percentile": 0.98409
+   "percentile": 0.9841
   },
   "CVE-2026-142383": {
    "kev": true,
@@ -1853,7 +1864,7 @@
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73384
+   "percentile": 0.73401
   },
   "CVE-2026-145705": {
    "kev": true,
@@ -1864,78 +1875,78 @@
   },
   "CVE-2026-145930": {
    "epss": 0.00608,
-   "percentile": 0.50691
+   "percentile": 0.50715
   },
   "CVE-2026-146700": {
    "epss": 0.00671,
-   "percentile": 0.53706
+   "percentile": 0.53731
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.50592
+   "percentile": 0.50615
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01649,
-   "percentile": 0.77819
+   "percentile": 0.77831
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03403,
-   "percentile": 0.89478
+   "percentile": 0.89487
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02095,
-   "percentile": 0.8267
+   "percentile": 0.82679
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03068,
-   "percentile": 0.88329
+   "percentile": 0.88337
   },
   "CVE-2026-147536": {
    "epss": 0.00835,
-   "percentile": 0.59491
+   "percentile": 0.59514
   },
   "CVE-2026-147761": {
    "epss": 0.02178,
-   "percentile": 0.83327
+   "percentile": 0.83337
   },
   "CVE-2026-151084": {
    "epss": 0.01194,
-   "percentile": 0.69654
+   "percentile": 0.69671
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02784,
-   "percentile": 0.87144
+   "percentile": 0.87151
   },
   "CVE-2026-152654": {
-   "epss": 0.00899,
-   "percentile": 0.61421
+   "epss": 0.01925,
+   "percentile": 0.81075
   },
   "CVE-2026-155310": {
    "epss": 0.0025,
-   "percentile": 0.17134
+   "percentile": 0.17129
   },
   "CVE-2026-155311": {
    "epss": 0.00245,
-   "percentile": 0.16434
+   "percentile": 0.1643
   },
   "CVE-2026-44031": {
    "epss": 0.00391,
-   "percentile": 0.35138
+   "percentile": 0.35154
   }
  },
  "kev_recent": [
