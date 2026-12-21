@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:05:13.790303Z",
+ "generated": "2026-12-21T09:07:36.843760Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "f22b26f961876ba7",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T07:27:23Z",
+   "first_seen": "2026-12-21T09:07:36.843760Z",
+   "cves": []
+  },
   {
    "id": "0812d8690218a25e",
    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
