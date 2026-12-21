@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:07:36.843760Z",
+ "generated": "2026-12-21T13:08:06.199605Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,72 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "968e1337913f1e7b",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T12:56:24Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "637136b0e6fef507",
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "link": "https://isc.sans.edu/diary/rss/33644",
+   "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-21T12:07:47Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "1ef1b889b76c155f",
+   "title": "European railway operator Eurostar discloses data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T11:38:02Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "993e626fc65ec7d7",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T11:30:25Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "5d21b2cf1a703a16",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T11:30:00Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "0cb0c43a2f87a5ba",
+   "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+   "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+   "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+   "source": "Securelist (Kaspersky)",
+   "tier": 1,
+   "published": "2026-12-21T10:00:34Z",
+   "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
   {
    "id": "f22b26f961876ba7",
    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
