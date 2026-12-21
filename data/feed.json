@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:08:06.199605Z",
+ "generated": "2026-12-21T16:54:38.321030Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -61,6 +61,50 @@
  },
  "items": [
   {
+   "id": "7c5fd0e7edb9372c",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T16:01:21Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": []
+  },
+  {
+   "id": "a6bc87482018a09a",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T15:26:55Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": []
+  },
+  {
+   "id": "2bfa370fefb6ac67",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T15:10:41Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": []
+  },
+  {
+   "id": "9d8bd0ab42214902",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T15:01:11Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": []
+  },
+  {
    "id": "968e1337913f1e7b",
    "title": "Nestlé data breach exposed information of 1 million accounts",
    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
@@ -69,6 +113,28 @@
    "tier": 2,
    "published": "2026-12-21T12:56:24Z",
    "first_seen": "2026-12-21T13:08:06.199605Z",
+   "cves": []
+  },
+  {
+   "id": "e28c0645ad000947",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T12:29:54Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": []
+  },
+  {
+   "id": "448dec40e6428622",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-21T12:21:36Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
    "cves": []
   },
   {
@@ -1620,6 +1686,19 @@
    "cves": []
   },
   {
+   "id": "91945e4c82f5e2d2",
+   "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+   "link": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+   "summary": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery. Credential access…",
+   "source": "The DFIR Report",
+   "tier": 1,
+   "published": "2026-12-14T14:44:06Z",
+   "first_seen": "2026-12-21T16:54:38.321030Z",
+   "cves": [
+    "CVE-2025-54309"
+   ]
+  },
+  {
    "id": "b6dbe822216d1de0",
    "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
    "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
@@ -1856,14 +1935,21 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.87224
+   "percentile": 0.87232
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83845
+   "percentile": 0.83854
+  },
+  "CVE-2025-54309": {
+   "kev": true,
+   "kev_added": "2025-07-22",
+   "ransomware": true,
+   "epss": 0.92306,
+   "percentile": 0.99825
   },
   "CVE-2026-105519": {
    "kev": true,
@@ -1881,71 +1967,71 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.01303,
-   "percentile": 0.72066
+   "percentile": 0.7208
   },
   "CVE-2026-123793": {
    "epss": 0.00913,
-   "percentile": 0.61899
+   "percentile": 0.61914
   },
   "CVE-2026-123903": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
-   "epss": 0.85561,
-   "percentile": 0.99728
+   "epss": 0.86046,
+   "percentile": 0.99735
   },
   "CVE-2026-125131": {
    "epss": 0.00443,
-   "percentile": 0.40114
+   "percentile": 0.40106
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
-   "percentile": 0.85578
+   "percentile": 0.85586
   },
   "CVE-2026-131524": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.09849,
-   "percentile": 0.95787
+   "percentile": 0.9579
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02714,
-   "percentile": 0.86804
+   "percentile": 0.86814
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.39127
+   "percentile": 0.39117
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57158
+   "percentile": 0.57172
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.60883
+   "percentile": 0.60897
   },
   "CVE-2026-138442": {
    "epss": 0.01582,
-   "percentile": 0.76896
+   "percentile": 0.76908
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.57899
+   "percentile": 0.57911
   },
   "CVE-2026-141110": {
    "epss": 0.00979,
-   "percentile": 0.63987
+   "percentile": 0.63997
   },
   "CVE-2026-142119": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
-   "epss": 0.32436,
-   "percentile": 0.9841
+   "epss": 0.34091,
+   "percentile": 0.98477
   },
   "CVE-2026-142383": {
    "kev": true,
@@ -1963,7 +2049,7 @@
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73401
+   "percentile": 0.73413
   },
   "CVE-2026-145705": {
    "kev": true,
@@ -1974,78 +2060,78 @@
   },
   "CVE-2026-145930": {
    "epss": 0.00608,
-   "percentile": 0.50715
+   "percentile": 0.50719
   },
   "CVE-2026-146700": {
    "epss": 0.00671,
-   "percentile": 0.53731
+   "percentile": 0.53745
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.50615
+   "percentile": 0.5062
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01649,
-   "percentile": 0.77831
+   "percentile": 0.77842
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03403,
-   "percentile": 0.89487
+   "percentile": 0.89492
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02095,
-   "percentile": 0.82679
+   "percentile": 0.82689
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
-   "epss": 0.03068,
-   "percentile": 0.88337
+   "epss": 0.0408,
+   "percentile": 0.91225
   },
   "CVE-2026-147536": {
    "epss": 0.00835,
-   "percentile": 0.59514
+   "percentile": 0.59523
   },
   "CVE-2026-147761": {
    "epss": 0.02178,
-   "percentile": 0.83337
+   "percentile": 0.83347
   },
   "CVE-2026-151084": {
    "epss": 0.01194,
-   "percentile": 0.69671
+   "percentile": 0.69685
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02784,
-   "percentile": 0.87151
+   "percentile": 0.8716
   },
   "CVE-2026-152654": {
-   "epss": 0.01925,
-   "percentile": 0.81075
+   "epss": 0.01991,
+   "percentile": 0.81772
   },
   "CVE-2026-155310": {
    "epss": 0.0025,
-   "percentile": 0.17129
+   "percentile": 0.17122
   },
   "CVE-2026-155311": {
    "epss": 0.00245,
-   "percentile": 0.1643
+   "percentile": 0.16423
   },
   "CVE-2026-44031": {
    "epss": 0.00391,
-   "percentile": 0.35154
+   "percentile": 0.3515
   }
  },
  "kev_recent": [
