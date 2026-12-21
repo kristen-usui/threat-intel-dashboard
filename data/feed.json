@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:34:58.769678Z",
+ "generated": "2026-12-21T05:05:13.790303Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "0812d8690218a25e",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T03:53:54Z",
+   "first_seen": "2026-12-21T05:05:13.790303Z",
+   "cves": []
+  },
+  {
+   "id": "f30dcf5586e9a9b3",
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "link": "https://isc.sans.edu/diary/rss/33642",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-21T02:05:17Z",
+   "first_seen": "2026-12-21T05:05:13.790303Z",
+   "cves": []
+  },
   {
    "id": "4821c124774d3cc3",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
