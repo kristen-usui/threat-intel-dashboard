@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:57:44.341912Z",
+ "generated": "2026-12-22T08:57:27.587994Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "94fc6e433711bbd9",
+   "title": "How I taught a fly to detect vishing emails",
+   "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+   "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+   "source": "Securelist (Kaspersky)",
+   "tier": 1,
+   "published": "2026-12-22T08:00:17Z",
+   "first_seen": "2026-12-22T08:57:27.587994Z",
+   "cves": []
+  },
+  {
+   "id": "bc872b7ed5670ead",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T07:33:08Z",
+   "first_seen": "2026-12-22T08:57:27.587994Z",
+   "cves": []
+  },
+  {
+   "id": "95d00e6606e807f4",
+   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33648",
+   "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[ 1 ]. The cutoff was first announced for January 2, then postponed by…",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-22T06:48:16Z",
+   "first_seen": "2026-12-22T08:57:27.587994Z",
+   "cves": []
+  },
   {
    "id": "faf1780da4d82ad2",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -295,7 +328,7 @@
   },
   {
    "id": "e28c0645ad000947",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the…",
    "source": "The Hacker News",
@@ -2074,17 +2107,6 @@
    "source": "Microsoft Security Blog",
    "tier": 1,
    "published": "2026-12-08T19:31:32Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "618c27251d6e639d",
-   "title": "Kaspersky Security Bulletin 2026. Statistics",
-   "link": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
-   "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-08T07:05:39Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
   }
