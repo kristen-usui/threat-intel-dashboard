@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:50:06.879860Z",
+ "generated": "2026-12-22T01:07:46.689342Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,50 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "74c751117afec857",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was…",
+   "source": "Krebs on Security",
+   "tier": 2,
+   "published": "2026-12-21T23:05:56Z",
+   "first_seen": "2026-12-22T01:07:46.689342Z",
+   "cves": []
+  },
+  {
+   "id": "05fb84296e66bddd",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T23:00:16Z",
+   "first_seen": "2026-12-22T01:07:46.689342Z",
+   "cves": []
+  },
+  {
+   "id": "46150f97ea00bee4",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "tier": 1,
+   "published": "2026-12-21T22:15:05Z",
+   "first_seen": "2026-12-22T01:07:46.689342Z",
+   "cves": []
+  },
+  {
+   "id": "cbf911dbc6a2870e",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-21T21:02:55Z",
+   "first_seen": "2026-12-22T01:07:46.689342Z",
+   "cves": []
+  },
   {
    "id": "de026125773a03b7",
    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -1986,17 +2030,6 @@
    "published": "2026-12-08T07:05:39Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "d3765bc1be731f2a",
-   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
-   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-   "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-07T23:00:42Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2594,14 +2627,6 @@
    "vendor": "Cisco",
    "product": "Secure Email Gateway",
    "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145693",
-   "dateAdded": "2026-12-07",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
    "ransomware": false
   }
  ]
