@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:57:11.319833Z",
+ "generated": "2026-12-22T20:52:06.735953Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "de2c4e1d5a698988",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-22T18:50:58Z",
+   "first_seen": "2026-12-22T20:52:06.735953Z",
+   "cves": []
+  },
+  {
+   "id": "b0131a4859cc532a",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T17:42:41Z",
+   "first_seen": "2026-12-22T20:52:06.735953Z",
+   "cves": []
+  },
+  {
+   "id": "4e3d83064b283916",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T17:31:20Z",
+   "first_seen": "2026-12-22T20:52:06.735953Z",
+   "cves": []
+  },
   {
    "id": "980943415e926967",
    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -125,6 +158,20 @@
    "published": "2026-12-22T12:00:00Z",
    "first_seen": "2026-12-22T13:03:36.297662Z",
    "cves": []
+  },
+  {
+   "id": "cf9436cdbd7c1766",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-22T12:00:00Z",
+   "first_seen": "2026-12-22T20:52:06.735953Z",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ]
   },
   {
    "id": "6ac419e91180e004",
@@ -2208,17 +2255,6 @@
    "published": "2026-12-08T21:47:53Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "898bb184c23c4574",
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-08T19:31:32Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2314,6 +2350,9 @@
    "percentile": 0.60916
   },
   "CVE-2026-138442": {
+   "kev": true,
+   "kev_added": "2026-12-22",
+   "ransomware": false,
    "epss": 0.01582,
    "percentile": 0.7693
   },
@@ -2351,6 +2390,9 @@
    "percentile": 0.73438
   },
   "CVE-2026-145459": {
+   "kev": true,
+   "kev_added": "2026-12-22",
+   "ransomware": false,
    "epss": 0.00355,
    "percentile": 0.30893
   },
@@ -2438,6 +2480,22 @@
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-145459",
+   "dateAdded": "2026-12-22",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-138442",
+   "dateAdded": "2026-12-22",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-155117",
    "dateAdded": "2026-12-18",
