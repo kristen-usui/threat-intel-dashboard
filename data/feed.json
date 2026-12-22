@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:07:46.689342Z",
+ "generated": "2026-12-22T04:57:44.341912Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,63 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "faf1780da4d82ad2",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T02:39:40Z",
+   "first_seen": "2026-12-22T04:57:44.341912Z",
+   "cves": [
+    "CVE-2026-145459"
+   ]
+  },
+  {
+   "id": "abccb1d5f0ad87de",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T02:28:11Z",
+   "first_seen": "2026-12-22T04:57:44.341912Z",
+   "cves": []
+  },
+  {
+   "id": "42169fa881ffab7e",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-22T02:26:28Z",
+   "first_seen": "2026-12-22T04:57:44.341912Z",
+   "cves": []
+  },
+  {
+   "id": "012d6d54ebf415e2",
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33646",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-22T02:00:02Z",
+   "first_seen": "2026-12-22T04:57:44.341912Z",
+   "cves": []
+  },
+  {
+   "id": "2438e84a12cb478d",
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-22T02:00:00Z",
+   "first_seen": "2026-12-22T04:57:44.341912Z",
+   "cves": []
+  },
   {
    "id": "74c751117afec857",
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -2161,6 +2218,7 @@
    "epss": 0.01368,
    "percentile": 0.73413
   },
+  "CVE-2026-145459": {},
   "CVE-2026-145705": {
    "kev": true,
    "kev_added": "2026-12-16",
