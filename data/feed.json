@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T04:58:19.571731Z",
+ "generated": "2026-12-23T08:57:37.986403Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,50 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "ca6eef1d12c85aae",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T08:30:49Z",
+   "first_seen": "2026-12-23T08:57:37.986403Z",
+   "cves": []
+  },
+  {
+   "id": "148d684ced81d1e9",
+   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+   "link": "https://isc.sans.edu/diary/rss/33650",
+   "summary": "Wireshark has a new feature: process metadata capture.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-23T08:24:03Z",
+   "first_seen": "2026-12-23T08:57:37.986403Z",
+   "cves": []
+  },
+  {
+   "id": "e5428efaa32ff5ab",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T08:21:46Z",
+   "first_seen": "2026-12-23T08:57:37.986403Z",
+   "cves": []
+  },
+  {
+   "id": "d99de70972303389",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T08:06:55Z",
+   "first_seen": "2026-12-23T08:57:37.986403Z",
+   "cves": []
+  },
   {
    "id": "0149e46567cbb752",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -187,7 +231,7 @@
    "id": "7633dadf49bd0560",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to…",
    "source": "The Hacker News",
    "tier": 2,
    "published": "2026-12-22T14:53:38Z",
