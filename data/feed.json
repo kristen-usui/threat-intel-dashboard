@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:57:37.986403Z",
+ "generated": "2026-12-23T13:04:39.585919Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,105 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "09d44830e4662a34",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T12:56:04Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "56c3806de4bc408e",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T12:16:48Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "f8548b41fbc0b125",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T12:09:21Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "08dce0da6b43158e",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T11:43:04Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "519f96845a143a8e",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T11:41:17Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "c13a6588bfacac85",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T10:40:05Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "a6a7ee3ff325e2cd",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T10:00:46Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "da7695acea42587e",
+   "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+   "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+   "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+   "source": "Securelist (Kaspersky)",
+   "tier": 1,
+   "published": "2026-12-23T10:00:34Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
+  {
+   "id": "0b8986bf24eff6eb",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T09:34:17Z",
+   "first_seen": "2026-12-23T13:04:39.585919Z",
+   "cves": []
+  },
   {
    "id": "ca6eef1d12c85aae",
    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
