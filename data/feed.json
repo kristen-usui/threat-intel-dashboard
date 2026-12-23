@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:52:06.735953Z",
+ "generated": "2026-12-23T01:11:03.756705Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "557ca2a6c3a47344",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "tier": 1,
+   "published": "2026-12-22T23:00:48Z",
+   "first_seen": "2026-12-23T01:11:03.756705Z",
+   "cves": []
+  },
+  {
+   "id": "a4dbff636c321aa6",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-22T22:32:06Z",
+   "first_seen": "2026-12-23T01:11:03.756705Z",
+   "cves": []
+  },
+  {
+   "id": "029c39817a575d90",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-22T21:25:12Z",
+   "first_seen": "2026-12-23T01:11:03.756705Z",
+   "cves": []
+  },
   {
    "id": "de2c4e1d5a698988",
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
@@ -2231,28 +2264,6 @@
    "source": "Unit 42",
    "tier": 1,
    "published": "2026-12-09T17:40:58Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "7007220c7cf3d94b",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange…",
-   "source": "Krebs on Security",
-   "tier": 2,
-   "published": "2026-12-09T00:42:14Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "36d0271f78e23367",
-   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-   "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
-   "source": "Cisco Talos",
-   "tier": 1,
-   "published": "2026-12-08T21:47:53Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
   }
