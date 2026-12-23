@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:04:39.585919Z",
+ "generated": "2026-12-23T16:56:31.029135Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,74 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "8c199f247f37ffec",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T16:50:51Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": []
+  },
+  {
+   "id": "280c9be8135b12c9",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T16:09:00Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": [
+    "CVE-2026-155101"
+   ]
+  },
+  {
+   "id": "def381b684154088",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T15:43:25Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": []
+  },
+  {
+   "id": "f53af1ab990dfbd1",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T15:29:06Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": []
+  },
+  {
+   "id": "63de3ca042411324",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T15:00:10Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": []
+  },
+  {
+   "id": "0044704297a63605",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T13:54:39Z",
+   "first_seen": "2026-12-23T16:56:31.029135Z",
+   "cves": []
+  },
   {
    "id": "09d44830e4662a34",
    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -2459,113 +2527,113 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.87246
+   "percentile": 0.87281
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83869
+   "percentile": 0.83914
   },
   "CVE-2025-54309": {
    "kev": true,
    "kev_added": "2025-07-22",
    "ransomware": true,
    "epss": 0.92306,
-   "percentile": 0.99825
+   "percentile": 0.99826
   },
   "CVE-2026-105519": {
    "kev": true,
    "kev_added": "2026-12-10",
    "ransomware": false,
    "epss": 0.9918,
-   "percentile": 0.99935
+   "percentile": 0.99936
   },
   "CVE-2026-114938": {
    "epss": 0.72739,
-   "percentile": 0.99469
+   "percentile": 0.99471
   },
   "CVE-2026-120017": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.01303,
-   "percentile": 0.72106
+   "percentile": 0.72177
   },
   "CVE-2026-123793": {
    "epss": 0.00913,
-   "percentile": 0.61938
+   "percentile": 0.62038
   },
   "CVE-2026-123903": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
    "epss": 0.86046,
-   "percentile": 0.99736
+   "percentile": 0.99737
   },
   "CVE-2026-125131": {
    "epss": 0.00443,
-   "percentile": 0.40078
+   "percentile": 0.40154
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
-   "percentile": 0.85602
+   "percentile": 0.85641
   },
   "CVE-2026-131524": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.09849,
-   "percentile": 0.95796
+   "percentile": 0.95806
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02874,
-   "percentile": 0.87582
+   "percentile": 0.87618
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.39088
+   "percentile": 0.39165
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57173
+   "percentile": 0.57279
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.60916
+   "percentile": 0.6102
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
-   "epss": 0.01582,
-   "percentile": 0.7693
+   "epss": 0.02836,
+   "percentile": 0.87443
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.57918
+   "percentile": 0.58025
   },
   "CVE-2026-141110": {
    "epss": 0.00979,
-   "percentile": 0.6402
+   "percentile": 0.6411
   },
   "CVE-2026-142119": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
    "epss": 0.34091,
-   "percentile": 0.98479
+   "percentile": 0.98484
   },
   "CVE-2026-142383": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.75921,
-   "percentile": 0.99543
+   "percentile": 0.99544
   },
   "CVE-2026-142748": {
    "kev": true,
@@ -2576,18 +2644,18 @@
   },
   "CVE-2026-143945": {
    "epss": 0.17675,
-   "percentile": 0.97308
+   "percentile": 0.97316
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73438
+   "percentile": 0.7351
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
-   "epss": 0.00355,
-   "percentile": 0.30893
+   "epss": 0.00574,
+   "percentile": 0.48994
   },
   "CVE-2026-145705": {
    "kev": true,
@@ -2598,78 +2666,82 @@
   },
   "CVE-2026-145930": {
    "epss": 0.00608,
-   "percentile": 0.50707
+   "percentile": 0.50784
   },
   "CVE-2026-146700": {
    "epss": 0.00671,
-   "percentile": 0.53738
+   "percentile": 0.53841
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.50607
+   "percentile": 0.50686
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01488,
-   "percentile": 0.75506
+   "percentile": 0.75567
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03163,
-   "percentile": 0.88703
+   "percentile": 0.88735
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02451,
-   "percentile": 0.85276
+   "percentile": 0.85316
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.90697
+   "percentile": 0.90722
   },
   "CVE-2026-147536": {
    "epss": 0.00835,
-   "percentile": 0.59542
+   "percentile": 0.59646
   },
   "CVE-2026-147761": {
    "epss": 0.02178,
-   "percentile": 0.83364
+   "percentile": 0.83409
   },
   "CVE-2026-151084": {
    "epss": 0.01194,
-   "percentile": 0.69707
+   "percentile": 0.69787
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02784,
-   "percentile": 0.87174
+   "percentile": 0.87209
   },
   "CVE-2026-152654": {
    "epss": 0.01991,
-   "percentile": 0.81791
+   "percentile": 0.81833
+  },
+  "CVE-2026-155101": {
+   "epss": 0.00496,
+   "percentile": 0.44138
   },
   "CVE-2026-155310": {
    "epss": 0.0025,
-   "percentile": 0.17084
+   "percentile": 0.17168
   },
   "CVE-2026-155311": {
    "epss": 0.00245,
-   "percentile": 0.16383
+   "percentile": 0.1647
   },
   "CVE-2026-44031": {
    "epss": 0.00391,
-   "percentile": 0.35122
+   "percentile": 0.35193
   }
  },
  "kev_recent": [
