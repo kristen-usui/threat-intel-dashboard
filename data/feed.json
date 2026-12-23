@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:56:31.029135Z",
+ "generated": "2026-12-23T20:50:07.589537Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,50 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "788e74a03aef41a9",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T20:19:22Z",
+   "first_seen": "2026-12-23T20:50:07.589537Z",
+   "cves": []
+  },
+  {
+   "id": "81ab2af2103da570",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-23T19:36:16Z",
+   "first_seen": "2026-12-23T20:50:07.589537Z",
+   "cves": []
+  },
+  {
+   "id": "6d996dbcbef2d877",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T18:33:14Z",
+   "first_seen": "2026-12-23T20:50:07.589537Z",
+   "cves": []
+  },
+  {
+   "id": "f7a469d3b20253a9",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T17:40:49Z",
+   "first_seen": "2026-12-23T20:50:07.589537Z",
+   "cves": []
+  },
   {
    "id": "8c199f247f37ffec",
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -160,6 +204,21 @@
    "published": "2026-12-23T12:09:21Z",
    "first_seen": "2026-12-23T13:04:39.585919Z",
    "cves": []
+  },
+  {
+   "id": "f4d5056330572427",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-23T12:00:00Z",
+   "first_seen": "2026-12-23T20:50:07.589537Z",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-156441"
+   ]
   },
   {
    "id": "08dce0da6b43158e",
@@ -2501,17 +2560,6 @@
     "CVE-2026-142748",
     "CVE-2026-145705"
    ]
-  },
-  {
-   "id": "8cd0f7181b1a82ed",
-   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-   "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
-   "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-09T17:40:58Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2575,6 +2623,13 @@
   "CVE-2026-125131": {
    "epss": 0.00443,
    "percentile": 0.40154
+  },
+  "CVE-2026-125615": {
+   "kev": true,
+   "kev_added": "2026-12-23",
+   "ransomware": false,
+   "epss": 0.26413,
+   "percentile": 0.98109
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
@@ -2649,6 +2704,13 @@
   "CVE-2026-144285": {
    "epss": 0.01368,
    "percentile": 0.7351
+  },
+  "CVE-2026-144980": {
+   "kev": true,
+   "kev_added": "2026-12-23",
+   "ransomware": false,
+   "epss": 0.00759,
+   "percentile": 0.5719
   },
   "CVE-2026-145459": {
    "kev": true,
@@ -2739,12 +2801,51 @@
    "epss": 0.00245,
    "percentile": 0.1647
   },
+  "CVE-2026-156441": {
+   "kev": true,
+   "kev_added": "2026-12-23",
+   "ransomware": false,
+   "epss": 0.00817,
+   "percentile": 0.59096
+  },
   "CVE-2026-44031": {
    "epss": 0.00391,
    "percentile": 0.35193
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-156442",
+   "dateAdded": "2026-12-23",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "dateAdded": "2026-12-23",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "dateAdded": "2026-12-23",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "dateAdded": "2026-12-23",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-145459",
    "dateAdded": "2026-12-22",
