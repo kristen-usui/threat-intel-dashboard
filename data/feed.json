@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:11:03.756705Z",
+ "generated": "2026-12-23T04:58:19.571731Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,41 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "0149e46567cbb752",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security…",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-23T03:35:12Z",
+   "first_seen": "2026-12-23T04:58:19.571731Z",
+   "cves": []
+  },
+  {
+   "id": "148fa9c70cfa6ddd",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-23T02:43:08Z",
+   "first_seen": "2026-12-23T04:58:19.571731Z",
+   "cves": [
+    "CVE-2026-143945"
+   ]
+  },
+  {
+   "id": "7e57e0a631b6d35b",
+   "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+   "link": "https://isc.sans.edu/diary/rss/33652",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-23T02:00:02Z",
+   "first_seen": "2026-12-23T04:58:19.571731Z",
+   "cves": []
+  },
   {
    "id": "557ca2a6c3a47344",
    "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
@@ -2395,6 +2430,10 @@
    "ransomware": true,
    "epss": 0.9984,
    "percentile": 0.99961
+  },
+  "CVE-2026-143945": {
+   "epss": 0.17675,
+   "percentile": 0.97308
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
