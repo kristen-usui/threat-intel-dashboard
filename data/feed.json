@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:58:42.633841Z",
+ "generated": "2026-12-24T13:03:24.604553Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,63 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "b1ca902f3a6cbd26",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-24T13:02:50Z",
+   "first_seen": "2026-12-24T13:03:24.604553Z",
+   "cves": []
+  },
+  {
+   "id": "7c991b5d2316956b",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-24T10:50:25Z",
+   "first_seen": "2026-12-24T13:03:24.604553Z",
+   "cves": []
+  },
+  {
+   "id": "0203818af4f5d262",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-24T09:49:51Z",
+   "first_seen": "2026-12-24T13:03:24.604553Z",
+   "cves": []
+  },
+  {
+   "id": "5d6d007f96a13f71",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-24T09:24:19Z",
+   "first_seen": "2026-12-24T13:03:24.604553Z",
+   "cves": []
+  },
+  {
+   "id": "d888781c5acce011",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-24T09:24:16Z",
+   "first_seen": "2026-12-24T13:03:24.604553Z",
+   "cves": [
+    "CVE-2026-107101"
+   ]
+  },
   {
    "id": "0fca584551892bc8",
    "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
@@ -2651,6 +2708,10 @@
    "ransomware": false,
    "epss": 0.9918,
    "percentile": 0.99936
+  },
+  "CVE-2026-107101": {
+   "epss": 0.00699,
+   "percentile": 0.54968
   },
   "CVE-2026-114938": {
    "epss": 0.72739,
