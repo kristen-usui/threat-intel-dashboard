@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T04:59:31.997082Z",
+ "generated": "2026-12-24T08:58:42.633841Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,41 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "0fca584551892bc8",
+   "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+   "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+   "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+   "source": "Securelist (Kaspersky)",
+   "tier": 1,
+   "published": "2026-12-24T08:00:08Z",
+   "first_seen": "2026-12-24T08:58:42.633841Z",
+   "cves": []
+  },
+  {
+   "id": "380b317eaf5559ca",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-24T06:32:03Z",
+   "first_seen": "2026-12-24T08:58:42.633841Z",
+   "cves": []
+  },
+  {
+   "id": "c3b19866b4e38964",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-24T05:48:28Z",
+   "first_seen": "2026-12-24T08:58:42.633841Z",
+   "cves": [
+    "CVE-2026-156441"
+   ]
+  },
   {
    "id": "d2d7e756ebeba980",
    "title": "2026 Wrapped: Unit 42 Insights Edition",
