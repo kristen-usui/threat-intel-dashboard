@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:50:07.589537Z",
+ "generated": "2026-12-24T01:08:26.682857Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "d2d7e756ebeba980",
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "tier": 1,
+   "published": "2026-12-23T23:00:36Z",
+   "first_seen": "2026-12-24T01:08:26.682857Z",
+   "cves": []
+  },
+  {
+   "id": "c818bd568e46c90b",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-23T22:22:29Z",
+   "first_seen": "2026-12-24T01:08:26.682857Z",
+   "cves": []
+  },
+  {
+   "id": "0a1559a83e2384f6",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-23T20:56:29Z",
+   "first_seen": "2026-12-24T01:08:26.682857Z",
+   "cves": []
+  },
   {
    "id": "788e74a03aef41a9",
    "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -2546,20 +2579,6 @@
    "cves": [
     "CVE-2026-142748"
    ]
-  },
-  {
-   "id": "6329cbb9aad8b716",
-   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-   "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-   "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.",
-   "source": "Cisco Talos",
-   "tier": 1,
-   "published": "2026-12-10T00:22:19Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ]
   }
  ],
  "cve_info": {
@@ -3196,54 +3215,6 @@
    "vendor": "Palo Alto Networks",
    "product": "PAN-OS",
    "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-52910",
-   "dateAdded": "2026-12-09",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-23871",
-   "dateAdded": "2026-12-09",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "dateAdded": "2026-12-09",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "dateAdded": "2026-12-09",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142748",
-   "dateAdded": "2026-12-09",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "ransomware": true
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "dateAdded": "2026-12-09",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
    "ransomware": false
   }
  ]
