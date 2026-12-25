@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:01:30.626152Z",
+ "generated": "2026-12-25T08:56:22.708508Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,41 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "7c882282404a7b93",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T06:53:34Z",
+   "first_seen": "2026-12-25T08:56:22.708508Z",
+   "cves": [
+    "CVE-2026-114015"
+   ]
+  },
+  {
+   "id": "352d4106f9cba2b6",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T06:09:38Z",
+   "first_seen": "2026-12-25T08:56:22.708508Z",
+   "cves": []
+  },
+  {
+   "id": "ed64ef5091a010d5",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T05:46:28Z",
+   "first_seen": "2026-12-25T08:56:22.708508Z",
+   "cves": []
+  },
   {
    "id": "97bb972378f154a8",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -2719,6 +2754,10 @@
   "CVE-2026-107101": {
    "epss": 0.00699,
    "percentile": 0.5501
+  },
+  "CVE-2026-114015": {
+   "epss": 0.00885,
+   "percentile": 0.61234
   },
   "CVE-2026-114938": {
    "epss": 0.72739,
