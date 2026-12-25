@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:50:13.365096Z",
+ "generated": "2026-12-25T20:44:32.081934Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "e24ba72ff7ed0afa",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T18:28:52Z",
+   "first_seen": "2026-12-25T20:44:32.081934Z",
+   "cves": []
+  },
+  {
+   "id": "89c144aa7398d08f",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T17:19:21Z",
+   "first_seen": "2026-12-25T20:44:32.081934Z",
+   "cves": []
+  },
+  {
+   "id": "e0673355fb327aed",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T15:53:47Z",
+   "first_seen": "2026-12-25T20:44:32.081934Z",
+   "cves": []
+  },
   {
    "id": "e6998bf9b3b96fe8",
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -2709,32 +2742,6 @@
     "CVE-2026-105519",
     "CVE-2026-142748"
    ]
-  },
-  {
-   "id": "607d8797ba453ca9",
-   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-   "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-   "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-11T18:38:29Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-105519",
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ]
-  },
-  {
-   "id": "f314e34aa65bac83",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence…",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-11T17:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2901,13 +2908,6 @@
    "ransomware": false,
    "epss": 0.01835,
    "percentile": 0.80217
-  },
-  "CVE-2026-145705": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.80786,
-   "percentile": 0.99642
   },
   "CVE-2026-145930": {
    "epss": 0.00631,
