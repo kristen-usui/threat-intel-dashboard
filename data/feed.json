@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:57:36.789635Z",
+ "generated": "2026-12-25T16:50:13.365096Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "e6998bf9b3b96fe8",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-25T15:21:32Z",
+   "first_seen": "2026-12-25T16:50:13.365096Z",
+   "cves": []
+  },
   {
    "id": "cde9df20e81ea5dd",
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -2724,17 +2735,6 @@
    "published": "2026-12-11T17:00:00Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "c65b5b9b33764500",
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name…",
-   "source": "Krebs on Security",
-   "tier": 2,
-   "published": "2026-12-11T13:07:34Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2750,21 +2750,21 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.87293
+   "percentile": 0.87299
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83931
+   "percentile": 0.83938
   },
   "CVE-2025-54309": {
    "kev": true,
    "kev_added": "2025-07-22",
    "ransomware": true,
-   "epss": 0.92306,
-   "percentile": 0.99826
+   "epss": 0.9241,
+   "percentile": 0.99829
   },
   "CVE-2026-105519": {
    "kev": true,
@@ -2774,27 +2774,27 @@
    "percentile": 0.99936
   },
   "CVE-2026-107101": {
-   "epss": 0.00699,
-   "percentile": 0.5501
+   "epss": 0.00808,
+   "percentile": 0.58766
   },
   "CVE-2026-114015": {
-   "epss": 0.00885,
-   "percentile": 0.61234
+   "epss": 0.01132,
+   "percentile": 0.6829
   },
   "CVE-2026-114938": {
    "epss": 0.72739,
-   "percentile": 0.99471
+   "percentile": 0.99472
   },
   "CVE-2026-120017": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.01303,
-   "percentile": 0.72205
+   "epss": 0.01286,
+   "percentile": 0.71873
   },
   "CVE-2026-123793": {
    "epss": 0.00913,
-   "percentile": 0.62076
+   "percentile": 0.62046
   },
   "CVE-2026-123903": {
    "kev": true,
@@ -2805,73 +2805,73 @@
   },
   "CVE-2026-125131": {
    "epss": 0.00443,
-   "percentile": 0.40165
+   "percentile": 0.40086
   },
   "CVE-2026-125615": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
-   "epss": 0.74634,
-   "percentile": 0.99518
+   "epss": 0.8246,
+   "percentile": 0.99676
   },
   "CVE-2026-127148": {
    "epss": 0.02503,
-   "percentile": 0.85657
+   "percentile": 0.85667
   },
   "CVE-2026-131524": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
-   "epss": 0.09849,
-   "percentile": 0.95811
+   "epss": 0.15465,
+   "percentile": 0.9699
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02874,
-   "percentile": 0.87632
+   "percentile": 0.87638
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.39173
+   "percentile": 0.39095
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57319
+   "percentile": 0.57262
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.6106
+   "percentile": 0.61025
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
-   "epss": 0.02836,
-   "percentile": 0.87455
+   "epss": 0.03128,
+   "percentile": 0.88626
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.58062
+   "percentile": 0.58008
   },
   "CVE-2026-141110": {
    "epss": 0.00979,
-   "percentile": 0.64148
+   "percentile": 0.64133
   },
   "CVE-2026-142119": {
    "kev": true,
    "kev_added": "2026-12-15",
    "ransomware": false,
    "epss": 0.34091,
-   "percentile": 0.98485
+   "percentile": 0.98486
   },
   "CVE-2026-142383": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.71915,
-   "percentile": 0.99451
+   "percentile": 0.99452
   },
   "CVE-2026-142748": {
    "kev": true,
@@ -2881,119 +2881,119 @@
    "percentile": 0.99961
   },
   "CVE-2026-143945": {
-   "epss": 0.17675,
-   "percentile": 0.97319
+   "epss": 0.17705,
+   "percentile": 0.97324
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73538
+   "percentile": 0.73545
   },
   "CVE-2026-144980": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
-   "epss": 0.01172,
-   "percentile": 0.69279
+   "epss": 0.01298,
+   "percentile": 0.72121
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
-   "epss": 0.00574,
-   "percentile": 0.49023
+   "epss": 0.01835,
+   "percentile": 0.80217
   },
   "CVE-2026-145705": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.80786,
-   "percentile": 0.99641
+   "percentile": 0.99642
   },
   "CVE-2026-145930": {
    "epss": 0.00631,
-   "percentile": 0.52031
+   "percentile": 0.51939
   },
   "CVE-2026-146700": {
    "epss": 0.00671,
-   "percentile": 0.53882
+   "percentile": 0.53805
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.5072
+   "percentile": 0.50637
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01488,
-   "percentile": 0.75593
+   "percentile": 0.75601
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03163,
-   "percentile": 0.88748
+   "percentile": 0.88752
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02451,
-   "percentile": 0.85332
+   "percentile": 0.85341
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.90735
+   "percentile": 0.90738
   },
   "CVE-2026-147536": {
    "epss": 0.00835,
-   "percentile": 0.59685
+   "percentile": 0.59644
   },
   "CVE-2026-147761": {
    "epss": 0.02178,
-   "percentile": 0.83426
+   "percentile": 0.83434
   },
   "CVE-2026-151084": {
-   "epss": 0.01194,
-   "percentile": 0.69819
+   "epss": 0.11291,
+   "percentile": 0.96208
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
-   "epss": 0.02784,
-   "percentile": 0.87222
+   "epss": 0.07256,
+   "percentile": 0.94661
   },
   "CVE-2026-152654": {
    "epss": 0.01991,
-   "percentile": 0.81852
+   "percentile": 0.81862
   },
   "CVE-2026-155101": {
-   "epss": 0.00526,
-   "percentile": 0.46135
+   "epss": 0.08832,
+   "percentile": 0.95464
   },
   "CVE-2026-155310": {
    "epss": 0.0025,
-   "percentile": 0.17142
+   "percentile": 0.17053
   },
   "CVE-2026-155311": {
    "epss": 0.00245,
-   "percentile": 0.16449
+   "percentile": 0.16361
   },
   "CVE-2026-156441": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
-   "epss": 0.01404,
-   "percentile": 0.74183
+   "epss": 0.01624,
+   "percentile": 0.77597
   },
   "CVE-2026-44031": {
    "epss": 0.00391,
-   "percentile": 0.35188
+   "percentile": 0.35105
   }
  },
  "kev_recent": [
