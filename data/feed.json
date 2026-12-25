@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:56:22.708508Z",
+ "generated": "2026-12-25T12:57:36.789635Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "cde9df20e81ea5dd",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "link": "https://isc.sans.edu/diary/rss/33654",
+   "summary": "Wireshark has a new, nifty feature: distribution statistics.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-25T10:15:10Z",
+   "first_seen": "2026-12-25T12:57:36.789635Z",
+   "cves": []
+  },
+  {
+   "id": "ae09608f5ff70189",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T10:01:01Z",
+   "first_seen": "2026-12-25T12:57:36.789635Z",
+   "cves": []
+  },
+  {
+   "id": "97f72a19083b70a4",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T09:15:38Z",
+   "first_seen": "2026-12-25T12:57:36.789635Z",
+   "cves": []
+  },
   {
    "id": "7c882282404a7b93",
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -2700,17 +2733,6 @@
    "source": "Krebs on Security",
    "tier": 2,
    "published": "2026-12-11T13:07:34Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "08ea715365fd1482",
-   "title": "How we use ML tools to detect lateral movement",
-   "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
-   "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-11T10:00:07Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
   }
