@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:43:40.476957Z",
+ "generated": "2026-12-26T20:42:59.082961Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "e298ed032d4d5748",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-26T16:49:38Z",
+   "first_seen": "2026-12-26T20:42:59.082961Z",
+   "cves": []
+  },
   {
    "id": "12b161a32d72862d",
    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
