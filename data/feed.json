@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T04:52:56.657417Z",
+ "generated": "2026-12-26T08:50:19.729271Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "90da9cebf1c7fbfa",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-26T06:46:11Z",
+   "first_seen": "2026-12-26T08:50:19.729271Z",
+   "cves": []
+  },
   {
    "id": "c160a64b505c7ac1",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
