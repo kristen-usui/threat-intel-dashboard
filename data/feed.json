@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:44:32.081934Z",
+ "generated": "2026-12-26T01:06:43.619941Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "c160a64b505c7ac1",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-25T22:10:54Z",
+   "first_seen": "2026-12-26T01:06:43.619941Z",
+   "cves": []
+  },
   {
    "id": "e24ba72ff7ed0afa",
    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -2728,20 +2739,6 @@
    "published": "2026-12-12T03:20:24Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "a890a22b18beaee0",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance…",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-11T21:40:18Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-105519",
-    "CVE-2026-142748"
-   ]
   }
  ],
  "cve_info": {
@@ -2772,13 +2769,6 @@
    "ransomware": true,
    "epss": 0.9241,
    "percentile": 0.99829
-  },
-  "CVE-2026-105519": {
-   "kev": true,
-   "kev_added": "2026-12-10",
-   "ransomware": false,
-   "epss": 0.9918,
-   "percentile": 0.99936
   },
   "CVE-2026-107101": {
    "epss": 0.00808,
@@ -3339,14 +3329,6 @@
    "vendor": "Broadcom",
    "product": "VMware vCenter Server",
    "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "dateAdded": "2026-12-11",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
    "ransomware": false
   }
  ]
