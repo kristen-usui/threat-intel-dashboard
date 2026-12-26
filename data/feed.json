@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:50:19.729271Z",
+ "generated": "2026-12-26T12:54:31.825747Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "b9394972bca77a48",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-26T08:47:44Z",
+   "first_seen": "2026-12-26T12:54:31.825747Z",
+   "cves": []
+  },
   {
    "id": "90da9cebf1c7fbfa",
    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
