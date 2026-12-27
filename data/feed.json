@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:50:30.931720Z",
+ "generated": "2026-12-27T12:56:18.195284Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "4e6c566bfdcc6507",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-27T09:37:43Z",
+   "first_seen": "2026-12-27T12:56:18.195284Z",
+   "cves": []
+  },
   {
    "id": "e298ed032d4d5748",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
