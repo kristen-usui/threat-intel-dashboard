@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T09:10:09.037264Z",
+ "generated": "2026-12-28T13:08:07.962205Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "70c82b26d1d00d5b",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-28T12:23:41Z",
+   "first_seen": "2026-12-28T13:08:07.962205Z",
+   "cves": []
+  },
+  {
+   "id": "45946b4a730b4f58",
+   "title": "What happens after infection? A look at common C2 communication methods",
+   "link": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+   "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+   "source": "Securelist (Kaspersky)",
+   "tier": 1,
+   "published": "2026-12-28T11:00:16Z",
+   "first_seen": "2026-12-28T13:08:07.962205Z",
+   "cves": []
+  },
   {
    "id": "ebbd21dbb85f03d7",
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -2849,17 +2871,6 @@
    "cves": [
     "CVE-2025-54309"
    ]
-  },
-  {
-   "id": "b6dbe822216d1de0",
-   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
-   "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
-   "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-14T10:00:49Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
