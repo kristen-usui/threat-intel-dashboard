@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:58:06.555052Z",
+ "generated": "2026-12-28T20:49:54.622517Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "a41e1a68bebfd6bf",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-28T19:59:35Z",
+   "first_seen": "2026-12-28T20:49:54.622517Z",
+   "cves": []
+  },
+  {
+   "id": "7eaa7eb58abd465f",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-28T17:00:39Z",
+   "first_seen": "2026-12-28T20:49:54.622517Z",
+   "cves": []
+  },
   {
    "id": "9a1e48027e237cad",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
@@ -169,6 +191,20 @@
    "published": "2026-12-28T12:23:41Z",
    "first_seen": "2026-12-28T13:08:07.962205Z",
    "cves": []
+  },
+  {
+   "id": "538006770148f75b",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-28T12:00:00Z",
+   "first_seen": "2026-12-28T20:49:54.622517Z",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-152654"
+   ]
   },
   {
    "id": "45946b4a730b4f58",
@@ -2913,28 +2949,6 @@
    "published": "2026-12-14T23:00:26Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "40773ce813d27804",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply…",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-14T18:45:07Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "9fcdb2188011bf2f",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-14T17:01:55Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -3036,6 +3050,13 @@
    "ransomware": false,
    "epss": 0.03327,
    "percentile": 0.89314
+  },
+  "CVE-2026-139968": {
+   "kev": true,
+   "kev_added": "2026-12-28",
+   "ransomware": false,
+   "epss": 0.02231,
+   "percentile": 0.83826
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
@@ -3148,6 +3169,9 @@
    "percentile": 0.94662
   },
   "CVE-2026-152654": {
+   "kev": true,
+   "kev_added": "2026-12-28",
+   "ransomware": false,
    "epss": 0.01991,
    "percentile": 0.81857
   },
@@ -3176,6 +3200,30 @@
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-155261",
+   "dateAdded": "2026-12-28",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "dateAdded": "2026-12-28",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "dateAdded": "2026-12-28",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-156442",
    "dateAdded": "2026-12-23",
