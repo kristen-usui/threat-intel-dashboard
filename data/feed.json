@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:49:54.622517Z",
+ "generated": "2026-12-29T01:54:42.034332Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "7394f170089306d8",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-28T22:51:08Z",
+   "first_seen": "2026-12-29T01:54:42.034332Z",
+   "cves": []
+  },
+  {
+   "id": "60fce2bf138a3046",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-28T21:37:41Z",
+   "first_seen": "2026-12-29T01:54:42.034332Z",
+   "cves": []
+  },
   {
    "id": "a41e1a68bebfd6bf",
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -2936,17 +2958,6 @@
    "source": "SANS Internet Storm Center",
    "tier": 1,
    "published": "2026-12-15T02:00:03Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "a89e24ab0fa351ce",
-   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-   "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-   "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-14T23:00:26Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
   }
