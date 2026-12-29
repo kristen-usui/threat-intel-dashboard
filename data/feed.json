@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:03:01.665561Z",
+ "generated": "2026-12-29T16:56:03.853055Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -61,6 +61,83 @@
  },
  "items": [
   {
+   "id": "ed3b18910dba9ce5",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T16:32:43Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "248e80a20b909cee",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-29T16:11:48Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "c8ea47fc7227aa20",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-29T16:11:45Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "42c3c152ce0ff8e0",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-29T16:07:53Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "32a89286cd29dfe9",
+   "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33660",
+   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-29T15:39:31Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "9ea54c5d5bf36438",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T15:00:16Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
+   "id": "b699089abf39ca8a",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T14:43:10Z",
+   "first_seen": "2026-12-29T16:56:03.853055Z",
+   "cves": []
+  },
+  {
    "id": "bed8313f9c326126",
    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -108,7 +185,7 @@
   },
   {
    "id": "5c20871dabb9180a",
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
    "source": "The Hacker News",
@@ -2830,61 +2907,6 @@
    "published": "2026-12-15T19:15:00Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "9381a719dcc65228",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-15T16:22:43Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "5276f906dc4f2ced",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-15T16:10:25Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "f494f82dd37534fa",
-   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-   "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-   "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-15T15:00:08Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "16cdedc1bf5df620",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-15T14:27:17Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "690619d9124cdb40",
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33626",
-   "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-15T13:33:19Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2900,33 +2922,33 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.028,
-   "percentile": 0.8729
+   "percentile": 0.87302
   },
   "CVE-2022-32793": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.02247,
-   "percentile": 0.83937
+   "percentile": 0.83952
   },
   "CVE-2026-107101": {
    "epss": 0.00808,
-   "percentile": 0.58671
+   "percentile": 0.58687
   },
   "CVE-2026-114015": {
    "epss": 0.01527,
-   "percentile": 0.76223
+   "percentile": 0.76244
   },
   "CVE-2026-120017": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.01286,
-   "percentile": 0.71852
+   "percentile": 0.71871
   },
   "CVE-2026-123793": {
    "epss": 0.01042,
-   "percentile": 0.65898
+   "percentile": 0.65922
   },
   "CVE-2026-123903": {
    "kev": true,
@@ -2937,7 +2959,7 @@
   },
   "CVE-2026-125131": {
    "epss": 0.00532,
-   "percentile": 0.46253
+   "percentile": 0.46246
   },
   "CVE-2026-125615": {
    "kev": true,
@@ -2951,44 +2973,44 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.15465,
-   "percentile": 0.96991
+   "percentile": 0.96993
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02874,
-   "percentile": 0.87633
+   "percentile": 0.87644
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.38874
+   "percentile": 0.38854
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57129
+   "percentile": 0.57144
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.60941
+   "percentile": 0.60965
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.03327,
-   "percentile": 0.89314
+   "percentile": 0.89325
   },
   "CVE-2026-139968": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.02231,
-   "percentile": 0.83826
+   "epss": 0.08812,
+   "percentile": 0.95464
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.57887
+   "percentile": 0.57905
   },
   "CVE-2026-142383": {
    "kev": true,
@@ -2999,118 +3021,118 @@
   },
   "CVE-2026-143945": {
    "epss": 0.17705,
-   "percentile": 0.97324
+   "percentile": 0.97327
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73533
+   "percentile": 0.73557
   },
   "CVE-2026-144980": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.01298,
-   "percentile": 0.72103
+   "percentile": 0.72126
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.01835,
-   "percentile": 0.80218
+   "percentile": 0.80235
   },
   "CVE-2026-145930": {
    "epss": 0.00631,
-   "percentile": 0.51727
+   "percentile": 0.51731
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.50424
+   "percentile": 0.50425
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01634,
-   "percentile": 0.77758
+   "percentile": 0.77781
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.0556,
-   "percentile": 0.93282
+   "percentile": 0.93289
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02451,
-   "percentile": 0.85341
+   "percentile": 0.85355
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.90731
+   "percentile": 0.9074
   },
   "CVE-2026-147536": {
    "epss": 0.00953,
-   "percentile": 0.63217
+   "percentile": 0.63243
   },
   "CVE-2026-147761": {
    "epss": 0.02009,
-   "percentile": 0.82029
+   "percentile": 0.82047
   },
   "CVE-2026-151084": {
    "epss": 0.11291,
-   "percentile": 0.96209
+   "percentile": 0.96212
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.07256,
-   "percentile": 0.94662
+   "percentile": 0.94667
   },
   "CVE-2026-152654": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.01991,
-   "percentile": 0.81857
+   "epss": 0.02665,
+   "percentile": 0.86638
   },
   "CVE-2026-155101": {
    "epss": 0.08832,
-   "percentile": 0.95466
+   "percentile": 0.95472
   },
   "CVE-2026-155310": {
    "epss": 0.00372,
-   "percentile": 0.3258
+   "percentile": 0.32553
   },
   "CVE-2026-155311": {
    "epss": 0.00364,
-   "percentile": 0.31692
+   "percentile": 0.31665
   },
   "CVE-2026-156441": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.03033,
-   "percentile": 0.88275
+   "percentile": 0.88287
   },
   "CVE-2026-157642": {
    "epss": 0.00295,
-   "percentile": 0.23152
+   "percentile": 0.23117
   },
   "CVE-2026-44031": {
    "epss": 0.00428,
-   "percentile": 0.38486
+   "percentile": 0.38465
   },
   "CVE-2026-81735": {
-   "epss": 0.00534,
-   "percentile": 0.46372
+   "epss": 0.00547,
+   "percentile": 0.47142
   }
  },
  "kev_recent": [
