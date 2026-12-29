@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:55:38.014850Z",
+ "generated": "2026-12-29T09:00:41.029013Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,30 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "4b54d97be563f718",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T08:14:58Z",
+   "first_seen": "2026-12-29T09:00:41.029013Z",
+   "cves": []
+  },
+  {
+   "id": "10b019e7896d71d3",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-29T07:50:25Z",
+   "first_seen": "2026-12-29T09:00:41.029013Z",
+   "cves": [
+    "CVE-2026-81735"
+   ]
+  },
   {
    "id": "e81137fbc70d5432",
    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -172,7 +196,7 @@
   },
   {
    "id": "7eaa7eb58abd465f",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool…",
    "source": "The Hacker News",
@@ -185,7 +209,7 @@
    "id": "9a1e48027e237cad",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division…",
+   "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but…",
    "source": "The Hacker News",
    "tier": 2,
    "published": "2026-12-28T16:27:40Z",
@@ -3004,28 +3028,6 @@
    "cves": [
     "CVE-2026-142748"
    ]
-  },
-  {
-   "id": "57efae06bb9a102d",
-   "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-   "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-   "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-15T08:48:06Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "c3ab90fb3a92f57c",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-15T08:46:42Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -3274,6 +3276,10 @@
   "CVE-2026-44031": {
    "epss": 0.00428,
    "percentile": 0.38486
+  },
+  "CVE-2026-81735": {
+   "epss": 0.00534,
+   "percentile": 0.46372
   }
  },
  "kev_recent": [
