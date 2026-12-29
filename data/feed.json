@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:56:03.853055Z",
+ "generated": "2026-12-29T20:51:55.733362Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -25,8 +25,9 @@
   },
   {
    "name": "Securelist (Kaspersky)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "The DFIR Report",
@@ -60,6 +61,30 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "8d36156278d8661c",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T20:36:45Z",
+   "first_seen": "2026-12-29T20:51:55.733362Z",
+   "cves": []
+  },
+  {
+   "id": "e3cdec87d993fde6",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-29T19:17:32Z",
+   "first_seen": "2026-12-29T20:51:55.733362Z",
+   "cves": [
+    "CVE-2026-81735"
+   ]
+  },
   {
    "id": "ed3b18910dba9ce5",
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -193,6 +218,20 @@
    "published": "2026-12-29T12:03:05Z",
    "first_seen": "2026-12-29T13:03:01.665561Z",
    "cves": []
+  },
+  {
+   "id": "d93225689c761ac0",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-29T12:00:00Z",
+   "first_seen": "2026-12-29T20:51:55.733362Z",
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-52728"
+   ]
   },
   {
    "id": "605100386dbc99ee",
@@ -2896,20 +2935,16 @@
    "published": "2026-12-16T00:11:40Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "1e180cdf360c5bcc",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM…",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-15T19:15:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
+  "CVE-2020-15175": {
+   "kev": true,
+   "kev_added": "2026-12-29",
+   "ransomware": false,
+   "epss": 0.69859,
+   "percentile": 0.99401
+  },
   "CVE-2022-0342": {
    "kev": true,
    "kev_added": "2026-12-16",
@@ -3130,12 +3165,51 @@
    "epss": 0.00428,
    "percentile": 0.38465
   },
+  "CVE-2026-52728": {
+   "kev": true,
+   "kev_added": "2026-12-29",
+   "ransomware": false,
+   "epss": 0.00685,
+   "percentile": 0.54233
+  },
   "CVE-2026-81735": {
    "epss": 0.00547,
    "percentile": 0.47142
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-52728",
+   "dateAdded": "2026-12-29",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "dateAdded": "2026-12-29",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "dateAdded": "2026-12-29",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "dateAdded": "2026-12-29",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-155261",
    "dateAdded": "2026-12-28",
