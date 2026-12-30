@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:51:55.733362Z",
+ "generated": "2026-12-30T01:06:40.472719Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -25,9 +25,8 @@
   },
   {
    "name": "Securelist (Kaspersky)",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "The DFIR Report",
@@ -61,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "1c432229f396d1a3",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So…",
+   "source": "Krebs on Security",
+   "tier": 2,
+   "published": "2026-12-29T23:17:21Z",
+   "first_seen": "2026-12-30T01:06:40.472719Z",
+   "cves": []
+  },
   {
    "id": "8d36156278d8661c",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -2924,17 +2934,6 @@
    "published": "2026-12-16T03:00:29Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "0a626900c90abb50",
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33628",
-   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-16T00:11:40Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -3560,22 +3559,6 @@
    "vendor": "Zyxel",
    "product": "Multiple Firewalls",
    "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142119",
-   "dateAdded": "2026-12-15",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "dateAdded": "2026-12-15",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
    "ransomware": false
   }
  ]
