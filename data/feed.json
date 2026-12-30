@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T16:54:21.796723Z",
+ "generated": "2026-12-30T20:50:48.110096Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -151,6 +151,21 @@
    "published": "2026-12-30T12:51:52Z",
    "first_seen": "2026-12-30T13:01:40.562469Z",
    "cves": []
+  },
+  {
+   "id": "bb6d18169a654a91",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-30T12:00:00Z",
+   "first_seen": "2026-12-30T20:50:48.110096Z",
+   "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-13403",
+    "CVE-2026-94182"
+   ]
   },
   {
    "id": "1f9dbd873b931ea4",
@@ -2880,54 +2895,6 @@
    "published": "2026-12-16T23:00:45Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "69f115acb15eaa53",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T19:26:51Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-145930"
-   ]
-  },
-  {
-   "id": "85e7263061ac3e81",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T18:49:03Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-131524"
-   ]
-  },
-  {
-   "id": "9aeecdebea99c6ef",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T17:00:55Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "6d181fbae6884077",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T16:56:17Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2964,19 +2931,19 @@
    "epss": 0.8246,
    "percentile": 0.99675
   },
-  "CVE-2026-131524": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.15465,
-   "percentile": 0.97002
-  },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02874,
    "percentile": 0.87665
+  },
+  "CVE-2026-13403": {
+   "kev": true,
+   "kev_added": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.00679,
+   "percentile": 0.54019
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
@@ -3036,10 +3003,6 @@
    "ransomware": false,
    "epss": 0.01835,
    "percentile": 0.80265
-  },
-  "CVE-2026-145930": {
-   "epss": 0.00631,
-   "percentile": 0.51746
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
@@ -3143,6 +3106,13 @@
   "CVE-2026-81735": {
    "epss": 0.00558,
    "percentile": 0.47802
+  },
+  "CVE-2026-94182": {
+   "kev": true,
+   "kev_added": "2026-12-30",
+   "ransomware": false,
+   "epss": 0.0076,
+   "percentile": 0.5711
   }
  },
  "kev_recent": [
