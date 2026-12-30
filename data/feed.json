@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T08:57:35.290271Z",
+ "generated": "2026-12-30T13:01:40.562469Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "86ce1c0c4739f32d",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T12:51:52Z",
+   "first_seen": "2026-12-30T13:01:40.562469Z",
+   "cves": []
+  },
+  {
+   "id": "1f9dbd873b931ea4",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T11:42:48Z",
+   "first_seen": "2026-12-30T13:01:40.562469Z",
+   "cves": []
+  },
+  {
+   "id": "e50b63582a22c849",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T09:16:32Z",
+   "first_seen": "2026-12-30T13:01:40.562469Z",
+   "cves": []
+  },
   {
    "id": "bdc61e6feb53c4f9",
    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -2836,80 +2869,6 @@
    "published": "2026-12-16T15:16:11Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "d0b6930b6246aa5a",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T12:54:08Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "5699739de2726f27",
-   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-16T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2022-0342",
-    "CVE-2022-26771",
-    "CVE-2022-32793"
-   ]
-  },
-  {
-   "id": "0c4016648d8053a9",
-   "title": "Rebuild the planet",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T11:46:04Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "bcce8936e7bfc936",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T11:24:34Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-151084"
-   ]
-  },
-  {
-   "id": "097583c4cb5ff682",
-   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-   "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-   "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-   "source": "Cisco Talos",
-   "tier": 1,
-   "published": "2026-12-16T11:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "33b1db43646da4ac",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T10:24:02Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-120017"
-   ]
   }
  ],
  "cve_info": {
@@ -2920,27 +2879,6 @@
    "epss": 0.69859,
    "percentile": 0.99401
   },
-  "CVE-2022-0342": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.99844,
-   "percentile": 0.99961
-  },
-  "CVE-2022-26771": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.028,
-   "percentile": 0.87302
-  },
-  "CVE-2022-32793": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.02247,
-   "percentile": 0.83952
-  },
   "CVE-2026-107101": {
    "epss": 0.00808,
    "percentile": 0.58687
@@ -2948,13 +2886,6 @@
   "CVE-2026-114015": {
    "epss": 0.01527,
    "percentile": 0.76244
-  },
-  "CVE-2026-120017": {
-   "kev": true,
-   "kev_added": "2026-12-16",
-   "ransomware": false,
-   "epss": 0.01286,
-   "percentile": 0.71871
   },
   "CVE-2026-123793": {
    "epss": 0.01042,
@@ -3087,10 +3018,6 @@
   "CVE-2026-147761": {
    "epss": 0.02009,
    "percentile": 0.82047
-  },
-  "CVE-2026-151084": {
-   "epss": 0.11291,
-   "percentile": 0.96212
   },
   "CVE-2026-151754": {
    "kev": true,
