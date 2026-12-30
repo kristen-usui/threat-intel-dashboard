@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:06:40.472719Z",
+ "generated": "2026-12-30T05:02:08.398860Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "00f96adf4335455d",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T02:38:42Z",
+   "first_seen": "2026-12-30T05:02:08.398860Z",
+   "cves": []
+  },
   {
    "id": "1c432229f396d1a3",
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -2912,28 +2923,6 @@
    "cves": [
     "CVE-2026-123903"
    ]
-  },
-  {
-   "id": "69e90b72d2395b69",
-   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33630",
-   "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-16T04:25:11Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "69aa693c4a92cd92",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding…",
-   "source": "Krebs on Security",
-   "tier": 2,
-   "published": "2026-12-16T03:00:29Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
