@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:02:08.398860Z",
+ "generated": "2026-12-30T08:57:35.290271Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "bdc61e6feb53c4f9",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T08:14:11Z",
+   "first_seen": "2026-12-30T08:57:35.290271Z",
+   "cves": []
+  },
+  {
+   "id": "4881809690097577",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T07:57:59Z",
+   "first_seen": "2026-12-30T08:57:35.290271Z",
+   "cves": []
+  },
+  {
+   "id": "0def7276f8308b72",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T05:18:45Z",
+   "first_seen": "2026-12-30T08:57:35.290271Z",
+   "cves": []
+  },
   {
    "id": "00f96adf4335455d",
    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -2877,52 +2910,6 @@
    "cves": [
     "CVE-2026-120017"
    ]
-  },
-  {
-   "id": "a99c43ba3508ba24",
-   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-   "link": "https://securelist.com/python-pickle-exploitation/122317/",
-   "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-16T08:00:30Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "c8ae27052736d6ae",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T07:14:09Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "14465fb702c69ef8",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T06:26:32Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "7241a00f6fb491b0",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T05:46:48Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-123903"
-   ]
   }
  ],
  "cve_info": {
@@ -2972,13 +2959,6 @@
   "CVE-2026-123793": {
    "epss": 0.01042,
    "percentile": 0.65922
-  },
-  "CVE-2026-123903": {
-   "kev": true,
-   "kev_added": "2026-12-15",
-   "ransomware": false,
-   "epss": 0.83139,
-   "percentile": 0.99685
   },
   "CVE-2026-125131": {
    "epss": 0.00532,
