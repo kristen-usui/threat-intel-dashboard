@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:01:40.562469Z",
+ "generated": "2026-12-30T16:54:21.796723Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,87 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "3c46abc65a772953",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T16:31:42Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": []
+  },
+  {
+   "id": "d2d023ae069f8f80",
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "link": "https://isc.sans.edu/diary/rss/33662",
+   "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and human behavior, staring at the copious volumes of books I overpaid for, on my shelves and seeing how long I can make this run on sentence go, to…",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-30T15:45:03Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": []
+  },
+  {
+   "id": "e022e78f222a2fc4",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T15:26:18Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": []
+  },
+  {
+   "id": "88041659ff8a19bd",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T15:18:58Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": [
+    "CVE-2026-19490"
+   ]
+  },
+  {
+   "id": "d134f9abde12c7ea",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-30T15:07:26Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": [
+    "CVE-2026-162355"
+   ]
+  },
+  {
+   "id": "d21997aa0a228ad7",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T13:58:29Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": []
+  },
+  {
+   "id": "c7aa40407e0d1489",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T13:10:18Z",
+   "first_seen": "2026-12-30T16:54:21.796723Z",
+   "cves": []
+  },
   {
    "id": "86ce1c0c4739f32d",
    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -2847,28 +2928,6 @@
    "published": "2026-12-16T16:56:17Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "e5dc704f4f3c51af",
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33632",
-   "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-16T15:38:20Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "e6870311d610386d",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-16T15:16:11Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2876,24 +2935,27 @@
    "kev": true,
    "kev_added": "2026-12-29",
    "ransomware": false,
-   "epss": 0.69859,
-   "percentile": 0.99401
+   "epss": 0.69753,
+   "percentile": 0.994
   },
   "CVE-2026-107101": {
+   "kev": true,
+   "kev_added": "2026-12-30",
+   "ransomware": false,
    "epss": 0.00808,
-   "percentile": 0.58687
+   "percentile": 0.58717
   },
   "CVE-2026-114015": {
    "epss": 0.01527,
-   "percentile": 0.76244
+   "percentile": 0.76284
   },
   "CVE-2026-123793": {
    "epss": 0.01042,
-   "percentile": 0.65922
+   "percentile": 0.65966
   },
   "CVE-2026-125131": {
    "epss": 0.00532,
-   "percentile": 0.46246
+   "percentile": 0.46256
   },
   "CVE-2026-125615": {
    "kev": true,
@@ -2907,172 +2969,247 @@
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.15465,
-   "percentile": 0.96993
+   "percentile": 0.97002
   },
   "CVE-2026-133146": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.02874,
-   "percentile": 0.87644
+   "percentile": 0.87665
   },
   "CVE-2026-134590": {
    "epss": 0.00432,
-   "percentile": 0.38854
+   "percentile": 0.38858
   },
   "CVE-2026-134906": {
    "epss": 0.00762,
-   "percentile": 0.57144
+   "percentile": 0.57175
   },
   "CVE-2026-134911": {
    "epss": 0.00879,
-   "percentile": 0.60965
+   "percentile": 0.61007
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.03327,
-   "percentile": 0.89325
+   "percentile": 0.89343
   },
   "CVE-2026-139968": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.08812,
-   "percentile": 0.95464
+   "epss": 0.09362,
+   "percentile": 0.95677
   },
   "CVE-2026-140328": {
    "epss": 0.00785,
-   "percentile": 0.57905
+   "percentile": 0.57933
   },
   "CVE-2026-142383": {
    "kev": true,
    "kev_added": "2026-12-16",
    "ransomware": false,
    "epss": 0.78185,
-   "percentile": 0.99593
+   "percentile": 0.99594
   },
   "CVE-2026-143945": {
    "epss": 0.17705,
-   "percentile": 0.97327
+   "percentile": 0.97333
   },
   "CVE-2026-144285": {
    "epss": 0.01368,
-   "percentile": 0.73557
+   "percentile": 0.73599
   },
   "CVE-2026-144980": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.01298,
-   "percentile": 0.72126
+   "percentile": 0.72168
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.01835,
-   "percentile": 0.80235
+   "percentile": 0.80265
   },
   "CVE-2026-145930": {
    "epss": 0.00631,
-   "percentile": 0.51731
+   "percentile": 0.51746
   },
   "CVE-2026-146833": {
    "epss": 0.00606,
-   "percentile": 0.50425
+   "percentile": 0.50437
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01634,
-   "percentile": 0.77781
+   "percentile": 0.7782
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.0556,
-   "percentile": 0.93289
+   "percentile": 0.93304
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02451,
-   "percentile": 0.85355
+   "percentile": 0.85381
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.9074
+   "percentile": 0.90757
   },
   "CVE-2026-147536": {
    "epss": 0.00953,
-   "percentile": 0.63243
+   "percentile": 0.63289
   },
   "CVE-2026-147761": {
    "epss": 0.02009,
-   "percentile": 0.82047
+   "percentile": 0.82073
   },
   "CVE-2026-151754": {
    "kev": true,
    "kev_added": "2026-12-17",
    "ransomware": false,
    "epss": 0.07256,
-   "percentile": 0.94667
+   "percentile": 0.94683
   },
   "CVE-2026-152654": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.02665,
-   "percentile": 0.86638
+   "epss": 0.02702,
+   "percentile": 0.86853
   },
   "CVE-2026-155101": {
    "epss": 0.08832,
-   "percentile": 0.95472
+   "percentile": 0.95485
   },
   "CVE-2026-155310": {
    "epss": 0.00372,
-   "percentile": 0.32553
+   "percentile": 0.32562
   },
   "CVE-2026-155311": {
    "epss": 0.00364,
-   "percentile": 0.31665
+   "percentile": 0.31675
   },
   "CVE-2026-156441": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.03033,
-   "percentile": 0.88287
+   "percentile": 0.88307
   },
   "CVE-2026-157642": {
-   "epss": 0.00295,
-   "percentile": 0.23117
+   "epss": 0.00835,
+   "percentile": 0.59619
+  },
+  "CVE-2026-162355": {
+   "epss": 0.00524,
+   "percentile": 0.45742
+  },
+  "CVE-2026-19490": {
+   "kev": true,
+   "kev_added": "2026-09-09",
+   "ransomware": false,
+   "epss": 0.74238,
+   "percentile": 0.99508
   },
   "CVE-2026-44031": {
    "epss": 0.00428,
-   "percentile": 0.38465
+   "percentile": 0.3847
   },
   "CVE-2026-52728": {
    "kev": true,
    "kev_added": "2026-12-29",
    "ransomware": false,
-   "epss": 0.00685,
-   "percentile": 0.54233
+   "epss": 0.02113,
+   "percentile": 0.82953
   },
   "CVE-2026-81735": {
-   "epss": 0.00547,
-   "percentile": 0.47142
+   "epss": 0.00558,
+   "percentile": 0.47802
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-94182",
+   "dateAdded": "2026-12-30",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "dateAdded": "2026-12-30",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "dateAdded": "2026-12-30",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "dateAdded": "2026-12-30",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "dateAdded": "2026-12-30",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "dateAdded": "2026-12-30",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "dateAdded": "2026-12-30",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "dateAdded": "2026-12-30",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-52728",
    "dateAdded": "2026-12-29",
