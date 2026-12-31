@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:55:03.174128Z",
+ "generated": "2026-12-31T20:47:48.544182Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "9726b9194efcbfe7",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-31T20:00:00Z",
+   "first_seen": "2026-12-31T20:47:48.544182Z",
+   "cves": []
+  },
   {
    "id": "02131063d595a14a",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -125,6 +136,19 @@
    "published": "2026-12-31T12:39:55Z",
    "first_seen": "2026-12-31T12:59:40.744731Z",
    "cves": []
+  },
+  {
+   "id": "051f01863b5e8939",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for…",
+   "source": "CISA Advisories",
+   "tier": 1,
+   "published": "2026-12-31T12:00:00Z",
+   "first_seen": "2026-12-31T20:47:48.544182Z",
+   "cves": [
+    "CVE-2026-160777"
+   ]
   },
   {
    "id": "c925fe82a2abeb49",
@@ -2638,72 +2662,6 @@
    "published": "2026-12-17T21:07:16Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "922dc12d3fd315cb",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T20:19:23Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "abc6c2fe5d52cfc4",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T19:48:21Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "367c77f965c1013d",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T19:24:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "77c51f4dc042f85b",
-   "title": "Pour one out for our incident response friends",
-   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-   "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-   "source": "Cisco Talos",
-   "tier": 1,
-   "published": "2026-12-17T19:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "dc804eb1f524e344",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T18:55:47Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "4bc02c9a07a9b05d",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T17:32:37Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2820,6 +2778,13 @@
   "CVE-2026-157642": {
    "epss": 0.00835,
    "percentile": 0.59633
+  },
+  "CVE-2026-160777": {
+   "kev": true,
+   "kev_added": "2026-12-31",
+   "ransomware": false,
+   "epss": 0.01446,
+   "percentile": 0.74947
   },
   "CVE-2026-162355": {
    "epss": 0.00641,
