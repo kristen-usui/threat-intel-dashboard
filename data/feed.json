@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T08:56:28.806822Z",
+ "generated": "2026-12-31T12:59:40.744731Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -61,8 +61,63 @@
  },
  "items": [
   {
+   "id": "22b9a9a99438cb67",
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "link": "https://isc.sans.edu/diary/rss/33664",
+   "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2026-12-31T12:39:55Z",
+   "first_seen": "2026-12-31T12:59:40.744731Z",
+   "cves": []
+  },
+  {
+   "id": "c925fe82a2abeb49",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-31T11:54:01Z",
+   "first_seen": "2026-12-31T12:59:40.744731Z",
+   "cves": []
+  },
+  {
+   "id": "e18599940cbb95dc",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-31T08:51:31Z",
+   "first_seen": "2026-12-31T12:59:40.744731Z",
+   "cves": []
+  },
+  {
+   "id": "1ac00fd234086660",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-31T08:48:35Z",
+   "first_seen": "2026-12-31T12:59:40.744731Z",
+   "cves": []
+  },
+  {
+   "id": "b0f0f1532c1e61d3",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-31T08:34:19Z",
+   "first_seen": "2026-12-31T12:59:40.744731Z",
+   "cves": []
+  },
+  {
    "id": "bd3c600038a91275",
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
    "source": "BleepingComputer",
@@ -2682,206 +2737,6 @@
    "published": "2026-12-17T13:51:19Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "f0b359787748b7df",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T12:57:41Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "09daa46bdf04485b",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T12:40:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "5947cea23992d20f",
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-146833"
-   ]
-  },
-  {
-   "id": "f55ad5cd998fa802",
-   "title": "Lantronix Inc. EDS5000",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "ea5b4978a794cbec",
-   "title": "DPS Telecom NetGuardian832-G5",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-134590",
-    "CVE-2026-134906",
-    "CVE-2026-134911",
-    "CVE-2026-140328"
-   ]
-  },
-  {
-   "id": "58e0f1a22027ed87",
-   "title": "Crebri Technologies ERP",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-147536"
-   ]
-  },
-  {
-   "id": "1dee270ca712a07d",
-   "title": "Tenda Technology Co. HG15",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "608a7b5f5d6998f3",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-133146",
-    "CVE-2026-151754"
-   ]
-  },
-  {
-   "id": "bb877131d17d087f",
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-147761"
-   ]
-  },
-  {
-   "id": "2953cf3dbc3396bf",
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "b361d2655869deac",
-   "title": "OFFIS DCMTK",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-125131",
-    "CVE-2026-44031"
-   ]
-  },
-  {
-   "id": "0f2ed5b9666dd614",
-   "title": "Netis Systems MW5360",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-144285"
-   ]
-  },
-  {
-   "id": "0b45e1f95ce7d1d2",
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-123793"
-   ]
-  },
-  {
-   "id": "cbc26c00e41a1c54",
-   "title": "Oxford Instruments Imaris Viewer",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-17T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-155310",
-    "CVE-2026-155311"
-   ]
-  },
-  {
-   "id": "f2212cad88c05953",
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33596",
-   "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-17T11:41:08Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "ec7ab52d85d4e791",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T11:30:39Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2903,14 +2758,6 @@
    "epss": 0.01527,
    "percentile": 0.76284
   },
-  "CVE-2026-123793": {
-   "epss": 0.01042,
-   "percentile": 0.65966
-  },
-  "CVE-2026-125131": {
-   "epss": 0.00532,
-   "percentile": 0.46256
-  },
   "CVE-2026-125615": {
    "kev": true,
    "kev_added": "2026-12-23",
@@ -2918,31 +2765,12 @@
    "epss": 0.8246,
    "percentile": 0.99675
   },
-  "CVE-2026-133146": {
-   "kev": true,
-   "kev_added": "2026-12-17",
-   "ransomware": false,
-   "epss": 0.02874,
-   "percentile": 0.87665
-  },
   "CVE-2026-13403": {
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
    "epss": 0.00679,
    "percentile": 0.54019
-  },
-  "CVE-2026-134590": {
-   "epss": 0.00432,
-   "percentile": 0.38858
-  },
-  "CVE-2026-134906": {
-   "epss": 0.00762,
-   "percentile": 0.57175
-  },
-  "CVE-2026-134911": {
-   "epss": 0.00879,
-   "percentile": 0.61007
   },
   "CVE-2026-138442": {
    "kev": true,
@@ -2958,17 +2786,9 @@
    "epss": 0.09362,
    "percentile": 0.95677
   },
-  "CVE-2026-140328": {
-   "epss": 0.00785,
-   "percentile": 0.57933
-  },
   "CVE-2026-143945": {
    "epss": 0.17705,
    "percentile": 0.97333
-  },
-  "CVE-2026-144285": {
-   "epss": 0.01368,
-   "percentile": 0.73599
   },
   "CVE-2026-144980": {
    "kev": true,
@@ -2983,10 +2803,6 @@
    "ransomware": false,
    "epss": 0.01835,
    "percentile": 0.80265
-  },
-  "CVE-2026-146833": {
-   "epss": 0.00606,
-   "percentile": 0.50437
   },
   "CVE-2026-146857": {
    "kev": true,
@@ -3016,21 +2832,6 @@
    "epss": 0.03843,
    "percentile": 0.90757
   },
-  "CVE-2026-147536": {
-   "epss": 0.00953,
-   "percentile": 0.63289
-  },
-  "CVE-2026-147761": {
-   "epss": 0.02009,
-   "percentile": 0.82073
-  },
-  "CVE-2026-151754": {
-   "kev": true,
-   "kev_added": "2026-12-17",
-   "ransomware": false,
-   "epss": 0.07256,
-   "percentile": 0.94683
-  },
   "CVE-2026-152654": {
    "kev": true,
    "kev_added": "2026-12-28",
@@ -3041,14 +2842,6 @@
   "CVE-2026-155101": {
    "epss": 0.08832,
    "percentile": 0.95485
-  },
-  "CVE-2026-155310": {
-   "epss": 0.00372,
-   "percentile": 0.32562
-  },
-  "CVE-2026-155311": {
-   "epss": 0.00364,
-   "percentile": 0.31675
   },
   "CVE-2026-156441": {
    "kev": true,
@@ -3071,10 +2864,6 @@
    "ransomware": false,
    "epss": 0.74238,
    "percentile": 0.99508
-  },
-  "CVE-2026-44031": {
-   "epss": 0.00428,
-   "percentile": 0.3847
   },
   "CVE-2026-52728": {
    "kev": true,
