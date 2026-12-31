@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:59:40.744731Z",
+ "generated": "2026-12-31T16:55:03.174128Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,61 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "02131063d595a14a",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-31T16:14:11Z",
+   "first_seen": "2026-12-31T16:55:03.174128Z",
+   "cves": []
+  },
+  {
+   "id": "e5e990ce78728ede",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-31T15:49:47Z",
+   "first_seen": "2026-12-31T16:55:03.174128Z",
+   "cves": []
+  },
+  {
+   "id": "96396d344e9c6004",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2026-12-31T15:17:26Z",
+   "first_seen": "2026-12-31T16:55:03.174128Z",
+   "cves": []
+  },
+  {
+   "id": "11e16e305aa3d051",
+   "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+   "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "tier": 1,
+   "published": "2026-12-31T15:00:31Z",
+   "first_seen": "2026-12-31T16:55:03.174128Z",
+   "cves": []
+  },
+  {
+   "id": "399793517ef32feb",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-31T14:45:30Z",
+   "first_seen": "2026-12-31T16:55:03.174128Z",
+   "cves": []
+  },
   {
    "id": "22b9a9a99438cb67",
    "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
@@ -2649,94 +2704,6 @@
    "published": "2026-12-17T17:32:37Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "2a684c1ab0237f32",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T16:38:25Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "a5c92397d92cec39",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T15:29:51Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "6ebe0aa9339189c1",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-17T15:01:11Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "a82e564db209e945",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T14:55:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "d5942b39bff049f3",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T14:49:19Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "4476f3c0248ad167",
-   "title": "Threat landscape for industrial automation systems. Q3 2026",
-   "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-   "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-   "source": "Securelist (Kaspersky)",
-   "tier": 1,
-   "published": "2026-12-17T14:28:47Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "f585c5791cb60ecd",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T14:24:20Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "7df030751b5ec488",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-17T13:51:19Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2745,118 +2712,118 @@
    "kev_added": "2026-12-29",
    "ransomware": false,
    "epss": 0.69753,
-   "percentile": 0.994
+   "percentile": 0.99401
   },
   "CVE-2026-107101": {
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
-   "epss": 0.00808,
-   "percentile": 0.58717
+   "epss": 0.01346,
+   "percentile": 0.73158
   },
   "CVE-2026-114015": {
    "epss": 0.01527,
-   "percentile": 0.76284
+   "percentile": 0.76299
   },
   "CVE-2026-125615": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.8246,
-   "percentile": 0.99675
+   "percentile": 0.99676
   },
   "CVE-2026-13403": {
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
-   "epss": 0.00679,
-   "percentile": 0.54019
+   "epss": 0.0167,
+   "percentile": 0.78287
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.03327,
-   "percentile": 0.89343
+   "percentile": 0.89353
   },
   "CVE-2026-139968": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
    "epss": 0.09362,
-   "percentile": 0.95677
+   "percentile": 0.9568
   },
   "CVE-2026-143945": {
    "epss": 0.17705,
-   "percentile": 0.97333
+   "percentile": 0.97337
   },
   "CVE-2026-144980": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.01298,
-   "percentile": 0.72168
+   "percentile": 0.72184
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.01835,
-   "percentile": 0.80265
+   "percentile": 0.80275
   },
   "CVE-2026-146857": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.01634,
-   "percentile": 0.7782
+   "percentile": 0.77832
   },
   "CVE-2026-146859": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.0556,
-   "percentile": 0.93304
+   "percentile": 0.93311
   },
   "CVE-2026-146868": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.02451,
-   "percentile": 0.85381
+   "percentile": 0.85391
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.90757
+   "percentile": 0.90764
   },
   "CVE-2026-152654": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.02702,
-   "percentile": 0.86853
+   "epss": 0.0739,
+   "percentile": 0.94767
   },
   "CVE-2026-155101": {
    "epss": 0.08832,
-   "percentile": 0.95485
+   "percentile": 0.95491
   },
   "CVE-2026-156441": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.03033,
-   "percentile": 0.88307
+   "percentile": 0.88316
   },
   "CVE-2026-157642": {
    "epss": 0.00835,
-   "percentile": 0.59619
+   "percentile": 0.59633
   },
   "CVE-2026-162355": {
-   "epss": 0.00524,
-   "percentile": 0.45742
+   "epss": 0.00641,
+   "percentile": 0.52186
   },
   "CVE-2026-19490": {
    "kev": true,
@@ -2870,21 +2837,29 @@
    "kev_added": "2026-12-29",
    "ransomware": false,
    "epss": 0.02113,
-   "percentile": 0.82953
+   "percentile": 0.82962
   },
   "CVE-2026-81735": {
    "epss": 0.00558,
-   "percentile": 0.47802
+   "percentile": 0.47788
   },
   "CVE-2026-94182": {
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
-   "epss": 0.0076,
-   "percentile": 0.5711
+   "epss": 0.01693,
+   "percentile": 0.78588
   }
  },
  "kev_recent": [
+  {
+   "cve": "CVE-2026-160777",
+   "dateAdded": "2026-12-31",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-94182",
    "dateAdded": "2026-12-30",
