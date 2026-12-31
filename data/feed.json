@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:50:48.110096Z",
+ "generated": "2026-12-31T01:03:23.251547Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "96baec53a3dadd6e",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-30T22:47:28Z",
+   "first_seen": "2026-12-31T01:03:23.251547Z",
+   "cves": []
+  },
+  {
+   "id": "b58e20efac1793af",
+   "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+   "source": "Unit 42",
+   "tier": 1,
+   "published": "2026-12-30T21:00:43Z",
+   "first_seen": "2026-12-31T01:03:23.251547Z",
+   "cves": []
+  },
+  {
+   "id": "cffc7d29cf123a71",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses…",
+   "source": "Microsoft Security Blog",
+   "tier": 1,
+   "published": "2026-12-30T21:00:00Z",
+   "first_seen": "2026-12-31T01:03:23.251547Z",
+   "cves": []
+  },
   {
    "id": "3c46abc65a772953",
    "title": "Princess Cruises phishing emails use real customer booking data",
@@ -2884,17 +2917,6 @@
    "published": "2026-12-17T02:55:12Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "b6fa6f5d6f26b39c",
-   "title": "The Future of OAuth Threats",
-   "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-   "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-16T23:00:45Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -3386,182 +3408,6 @@
    "vendor": "Ping Identity",
    "product": "PingAM",
    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-86934",
-   "dateAdded": "2026-12-16",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-58073",
-   "dateAdded": "2026-12-16",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "dateAdded": "2026-12-16",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "dateAdded": "2026-12-16",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145705",
-   "dateAdded": "2026-12-16",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-142383",
-   "dateAdded": "2026-12-16",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "dateAdded": "2026-12-16",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "dateAdded": "2026-12-16",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "dateAdded": "2026-12-16",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-46337",
-   "dateAdded": "2026-12-16",
-   "vendor": "ADOdb",
-   "product": "ADOdb",
-   "name": "ADOdb SQL Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4576",
-   "dateAdded": "2026-12-16",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4388",
-   "dateAdded": "2026-12-16",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4123",
-   "dateAdded": "2026-12-16",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-29927",
-   "dateAdded": "2026-12-16",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2024-38474",
-   "dateAdded": "2026-12-16",
-   "vendor": "Apache",
-   "product": "HTTP Server",
-   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2024-37152",
-   "dateAdded": "2026-12-16",
-   "vendor": "Argo Project",
-   "product": "Argo CD",
-   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2024-3157",
-   "dateAdded": "2026-12-16",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2024-25608",
-   "dateAdded": "2026-12-16",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2023-45648",
-   "dateAdded": "2026-12-16",
-   "vendor": "Apache",
-   "product": "Tomcat",
-   "name": "Apache Tomcat Improper Input Validation Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-32793",
-   "dateAdded": "2026-12-16",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-26771",
-   "dateAdded": "2026-12-16",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-0342",
-   "dateAdded": "2026-12-16",
-   "vendor": "Zyxel",
-   "product": "Multiple Firewalls",
-   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
    "ransomware": false
   }
  ]
