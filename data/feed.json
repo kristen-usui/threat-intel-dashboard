@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:52:46.238854Z",
+ "generated": "2027-01-01T20:46:30.838265Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -25,8 +25,9 @@
   },
   {
    "name": "Securelist (Kaspersky)",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "The DFIR Report",
@@ -2467,74 +2468,6 @@
    "published": "2026-12-18T21:11:31Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "afe857d90ebd04a0",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T20:12:09Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "a7160b5a42b4bdb1",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T19:54:51Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "3f7cfb7c7d371236",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T17:45:31Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "76687b0fff96a887",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T17:44:35Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-146888"
-   ]
-  },
-  {
-   "id": "923e5bf937c8fe92",
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-18T17:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "bbb429b2f049594b",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-18T17:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2601,13 +2534,6 @@
    "ransomware": false,
    "epss": 0.01835,
    "percentile": 0.80288
-  },
-  "CVE-2026-146888": {
-   "kev": true,
-   "kev_added": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.03843,
-   "percentile": 0.90773
   },
   "CVE-2026-152654": {
    "kev": true,
