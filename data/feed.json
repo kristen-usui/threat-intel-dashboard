@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:56:18.405125Z",
+ "generated": "2027-01-01T12:59:01.398996Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,39 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "7eb745acd84690a1",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2027-01-01T11:30:00Z",
+   "first_seen": "2027-01-01T12:59:01.398996Z",
+   "cves": []
+  },
+  {
+   "id": "90eb99858eda7d6b",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2027-01-01T11:20:28Z",
+   "first_seen": "2027-01-01T12:59:01.398996Z",
+   "cves": []
+  },
+  {
+   "id": "0897eed15c39174d",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to…",
+   "source": "The Hacker News",
+   "tier": 2,
+   "published": "2027-01-01T10:32:44Z",
+   "first_seen": "2027-01-01T12:59:01.398996Z",
+   "cves": []
+  },
   {
    "id": "e11e4fb4ad53867b",
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -2502,98 +2535,6 @@
    "published": "2026-12-18T15:00:10Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "3ae866dfddc080fb",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T12:02:23Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "a9ddf10af16b9918",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted…",
-   "source": "CISA Advisories",
-   "tier": 1,
-   "published": "2026-12-18T12:00:00Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": [
-    "CVE-2026-146857",
-    "CVE-2026-146859",
-    "CVE-2026-146868"
-   ]
-  },
-  {
-   "id": "12db1dfe5357769f",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T11:37:38Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "8a086d7abc3495e4",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T11:25:19Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "2d9de40b59387e5c",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T11:24:48Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "e1dc9bae8138cb85",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x…",
-   "source": "The Hacker News",
-   "tier": 2,
-   "published": "2026-12-18T11:13:35Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "5df4b0c540fc4402",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T10:20:40Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "e169d7d43b4eec02",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T09:16:32Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2660,27 +2601,6 @@
    "ransomware": false,
    "epss": 0.01835,
    "percentile": 0.80275
-  },
-  "CVE-2026-146857": {
-   "kev": true,
-   "kev_added": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.01634,
-   "percentile": 0.77832
-  },
-  "CVE-2026-146859": {
-   "kev": true,
-   "kev_added": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.0556,
-   "percentile": 0.93311
-  },
-  "CVE-2026-146868": {
-   "kev": true,
-   "kev_added": "2026-12-18",
-   "ransomware": false,
-   "epss": 0.02451,
-   "percentile": 0.85391
   },
   "CVE-2026-146888": {
    "kev": true,
