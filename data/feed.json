@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:59:01.398996Z",
+ "generated": "2027-01-01T16:52:46.238854Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,28 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "ddc0c2c9a1a373a6",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2027-01-01T13:31:39Z",
+   "first_seen": "2027-01-01T16:52:46.238854Z",
+   "cves": []
+  },
+  {
+   "id": "24307db3be0a6132",
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33666",
+   "summary": "Introduction",
+   "source": "SANS Internet Storm Center",
+   "tier": 1,
+   "published": "2027-01-01T13:20:57Z",
+   "first_seen": "2027-01-01T16:52:46.238854Z",
+   "cves": []
+  },
   {
    "id": "7eb745acd84690a1",
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -2513,28 +2535,6 @@
    "published": "2026-12-18T17:00:00Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "76bcaf3b40bd8d52",
-   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-   "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-   "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
-   "source": "Unit 42",
-   "tier": 1,
-   "published": "2026-12-18T15:00:21Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "9465fc4f3ffa6fb8",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T15:00:10Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2550,11 +2550,11 @@
    "kev_added": "2026-12-30",
    "ransomware": false,
    "epss": 0.01346,
-   "percentile": 0.73158
+   "percentile": 0.73184
   },
   "CVE-2026-114015": {
    "epss": 0.01527,
-   "percentile": 0.76299
+   "percentile": 0.76317
   },
   "CVE-2026-125615": {
    "kev": true,
@@ -2567,105 +2567,105 @@
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
-   "epss": 0.0167,
-   "percentile": 0.78287
+   "epss": 0.03171,
+   "percentile": 0.88833
   },
   "CVE-2026-138442": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.03327,
-   "percentile": 0.89353
+   "percentile": 0.89363
   },
   "CVE-2026-139968": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
-   "epss": 0.09362,
-   "percentile": 0.9568
+   "epss": 0.10898,
+   "percentile": 0.9614
   },
   "CVE-2026-143945": {
    "epss": 0.17705,
-   "percentile": 0.97337
+   "percentile": 0.97339
   },
   "CVE-2026-144980": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.01298,
-   "percentile": 0.72184
+   "percentile": 0.72208
   },
   "CVE-2026-145459": {
    "kev": true,
    "kev_added": "2026-12-22",
    "ransomware": false,
    "epss": 0.01835,
-   "percentile": 0.80275
+   "percentile": 0.80288
   },
   "CVE-2026-146888": {
    "kev": true,
    "kev_added": "2026-12-18",
    "ransomware": false,
    "epss": 0.03843,
-   "percentile": 0.90764
+   "percentile": 0.90773
   },
   "CVE-2026-152654": {
    "kev": true,
    "kev_added": "2026-12-28",
    "ransomware": false,
    "epss": 0.0739,
-   "percentile": 0.94767
+   "percentile": 0.94771
   },
   "CVE-2026-155101": {
    "epss": 0.08832,
-   "percentile": 0.95491
+   "percentile": 0.95494
   },
   "CVE-2026-156441": {
    "kev": true,
    "kev_added": "2026-12-23",
    "ransomware": false,
    "epss": 0.03033,
-   "percentile": 0.88316
+   "percentile": 0.88327
   },
   "CVE-2026-157642": {
    "epss": 0.00835,
-   "percentile": 0.59633
+   "percentile": 0.59658
   },
   "CVE-2026-160777": {
    "kev": true,
    "kev_added": "2026-12-31",
    "ransomware": false,
-   "epss": 0.01446,
-   "percentile": 0.74947
+   "epss": 0.08548,
+   "percentile": 0.95366
   },
   "CVE-2026-162355": {
    "epss": 0.00641,
-   "percentile": 0.52186
+   "percentile": 0.52207
   },
   "CVE-2026-19490": {
    "kev": true,
    "kev_added": "2026-09-09",
    "ransomware": false,
    "epss": 0.74238,
-   "percentile": 0.99508
+   "percentile": 0.99509
   },
   "CVE-2026-52728": {
    "kev": true,
    "kev_added": "2026-12-29",
    "ransomware": false,
    "epss": 0.02113,
-   "percentile": 0.82962
+   "percentile": 0.82976
   },
   "CVE-2026-81735": {
    "epss": 0.00558,
-   "percentile": 0.47788
+   "percentile": 0.47807
   },
   "CVE-2026-94182": {
    "kev": true,
    "kev_added": "2026-12-30",
    "ransomware": false,
    "epss": 0.01693,
-   "percentile": 0.78588
+   "percentile": 0.78607
   }
  },
  "kev_recent": [
