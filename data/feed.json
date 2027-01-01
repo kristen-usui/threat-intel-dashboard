@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:47:48.544182Z",
+ "generated": "2027-01-01T01:13:55.821296Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -60,6 +60,17 @@
   "epss_error": null
  },
  "items": [
+  {
+   "id": "a3b9c2037c51b93d",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "source": "BleepingComputer",
+   "tier": 2,
+   "published": "2026-12-31T20:56:54Z",
+   "first_seen": "2027-01-01T01:13:55.821296Z",
+   "cves": []
+  },
   {
    "id": "9726b9194efcbfe7",
    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
@@ -2640,28 +2651,6 @@
    "published": "2026-12-18T03:05:10Z",
    "first_seen": "2026-12-19T02:14:43.910642Z",
    "cves": []
-  },
-  {
-   "id": "231abe09ebeb70a0",
-   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "link": "https://isc.sans.edu/diary/rss/33636",
-   "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations…",
-   "source": "SANS Internet Storm Center",
-   "tier": 1,
-   "published": "2026-12-18T01:04:20Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "4234d890eef1905d",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
-   "source": "Microsoft Security Blog",
-   "tier": 1,
-   "published": "2026-12-17T21:07:16Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -3071,30 +3060,6 @@
    "vendor": "Mitel",
    "product": "MiCollab",
    "name": "Mitel MiCollab SQL Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-154269",
-   "dateAdded": "2026-12-17",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "dateAdded": "2026-12-17",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-133146",
-   "dateAdded": "2026-12-17",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
    "ransomware": false
   }
  ]
