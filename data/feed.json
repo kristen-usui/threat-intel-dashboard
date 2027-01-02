@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:46:30.838265Z",
+ "generated": "2027-01-02T01:03:32.759263Z",
  "demo": false,
  "retention_days": 14,
  "sources": [
@@ -25,9 +25,8 @@
   },
   {
    "name": "Securelist (Kaspersky)",
-   "ok": false,
-   "count": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "The DFIR Report",
@@ -2446,28 +2445,6 @@
    "published": "2026-12-19T06:49:06Z",
    "first_seen": "2026-12-19T08:46:50.608054Z",
    "cves": []
-  },
-  {
-   "id": "a8faa656489fd7a6",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T22:41:27Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
-  },
-  {
-   "id": "43f92c0cf6b91738",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "source": "BleepingComputer",
-   "tier": 2,
-   "published": "2026-12-18T21:11:31Z",
-   "first_seen": "2026-12-19T02:14:43.910642Z",
-   "cves": []
   }
  ],
  "cve_info": {
@@ -2769,86 +2746,6 @@
    "vendor": "ServiceNow",
    "product": "ServiceNow AI Platform",
    "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-155117",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-155112",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-155111",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "dateAdded": "2026-12-18",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-152070",
-   "dateAdded": "2026-12-18",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-146888",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-146879",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-146868",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab and MiVoice",
-   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-146859",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-146857",
-   "dateAdded": "2026-12-18",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab SQL Injection Vulnerability",
    "ransomware": false
   }
  ]
